@@ -1,0 +1,297 @@
+{
+  "edition_date": "2026-11-25",
+  "computed_at": "2026-12-06T18:00:48.138590-08:00",
+  "counts": {
+    "pipeline_selected": 8,
+    "discord_published": 6,
+    "matched": 0,
+    "false_positives": 8,
+    "false_negatives": 6,
+    "fn_breakdown": {
+      "in_extended": 3,
+      "dropped_by_selector": 2,
+      "scraper_gap": 1
+    }
+  },
+  "metrics": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "jaccard": 0.0
+  },
+  "matched": [],
+  "false_positives": [
+    {
+      "title": "What Are Local Movie Theaters Showing for Thanksgiving 2026?",
+      "url": "https://www.indiewire.com/news/general-news/what-are-movie-theaters-showing-thanksgiving-2026-1235231227/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "How 'Backrooms' Artisans Transformed YouTube Series Into Cinema’s Favorite Liminal Space Using 30,000 Square Feet of Sets and Four Sound Stages",
+      "url": "https://variety.com/2026/artisans/news/backrooms-visual-effects-production-design-1236958246/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Cult Hit 'Hundreds of Beavers' Returns to Theaters for Big Christmas Expansion",
+      "url": "https://www.indiewire.com/news/breaking-news/hundreds-of-beavers-returns-theaters-christmas-expansion-1235231135/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Where Are Rick Dalton and Sharon Tate in 'The Further Mis-Adventures of\r\n Cliff Booth'?",
+      "url": "https://www.indiewire.com/features/general/cliff-booth-where-are-rick-dalton-sharon-tate-sequel-1235230919/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Oscars Visual Effects Top 20 Revealed: Disney Leads With Four Titles as ‘The Odyssey,’ ‘Ramayana,’ ‘Dune: Part Three’ and ‘Wildwood’ Make the Cut (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/awards/oscars-visual-effects-top-20-shortlist-disney-dune-odyssey-1236957450/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": true,
+        "business": true,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "GloRilla to Make Acting Debut in Deon Taylor's Horror-Thriller 'Don't\r\n Open the Door,' Starring Armani Greer (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/glorilla-acting-debut-dont-open-the-door-cast-armani-greer-1236956662/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": true,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Fixing Netflix's TV Problem: 5 Changes the Streamer Should Make for\r\n Better, Sturdier, and Buzzier Series",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNGVMMkFhMWpQRXNSdnN4V1hCMGxXbFhLVHRtLWVDYkloY1dhV3ZMM2l4bW1rdUU3VWhJZjQzQm9BWW9MRkNXWm5acXNEY1Y4Z3VVTHRoWUNTN3FFTXNCWXg5NEx3N1FWLXo4M3JocER6dUtzc1BLLXlWTmxobW1OOUtUdEdnaW00Uk04UEhYc3BfNHFmSFBabGt3Z2lrR01GUkUxSU02Uy1BbVU?oc=5",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": true,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "The Top 21 New Movies Streaming Now",
+      "url": "https://www.thewrap.com/creative-content/movies/best-new-streaming-movies-november-2026/",
+      "source": "The Wrap",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "in_extended",
+      "discord_section": "CASTING",
+      "discord_text": "Sofia Carson, Taylor John Smith, Charlie Hall board Netflix NFL rom-com The Christmas Game",
+      "discord_urls": [
+        "https://deadline.com/2026/11/sofia-carson-the-christmas-game-netflix-rom-com-1237232688"
+      ],
+      "pipeline_candidate": {
+        "title": "Christmas Day 2024",
+        "url": "https://deadline.com/2024/12/beyonce-square-dances-blue-ivy-nfl-gameday-halftime-a-cowboy-carter-christmas-1236242358/",
+        "source": "Deadline",
+        "_score": 1.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Lily James to star in Universal's The Hunting Party",
+      "discord_urls": [
+        "https://deadline.com/2026/11/lily-james-hunting-party-movie-adaptation-universal-1237232787"
+      ],
+      "pipeline_candidate": {
+        "title": "Lily James To Star & Produce ‘The Hunting Party’ Adaptation At Universal",
+        "url": "https://deadline.com/2026/11/lily-james-hunting-party-movie-adaptation-universal-1237232787/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "CASTING",
+      "discord_text": "Lauren Ash, Mae Martin join adult animated comedy Dirts",
+      "discord_urls": [
+        "https://deadline.com/2026/11/lauren-ash-mae-martin-dirts-shozer-comedy-1237232683"
+      ],
+      "pipeline_candidate": {
+        "title": "Lauren Ash & Mae Martin Among Cast Of Shozer’s Adult Animation High-School Comedy ‘Dirts’",
+        "url": "https://deadline.com/2026/11/lauren-ash-mae-martin-dirts-shozer-comedy-1237232683/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "IFC buys The Trip to the Northern Lights with Steve Coogan and Rob Brydon",
+      "discord_urls": [
+        "https://deadline.com/2026/11/steve-coogan-trip-to-the-northern-lights-ifc-1237233265"
+      ],
+      "pipeline_candidate": {
+        "title": "IFC Acquires ‘The Trip To The Northern Lights’, Latest In Michael Winterbottom, Steve Coogan & Rob Brydon Franchise",
+        "url": "https://deadline.com/2026/11/steve-coogan-trip-to-the-northern-lights-ifc-1237233265/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "GREENLIT",
+      "discord_text": "Takashi Miike's Bad Lieutenant: Tokyo set for early 2027",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/takashi-miike-bad-lieutenant-tokyo-release-date-1236763105"
+      ],
+      "pipeline_candidate": {
+        "title": "Takashi Miike’s ‘Bad Lieutenant: Tokyo’ From Neon Gets Early 2027 Release",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/takashi-miike-bad-lieutenant-tokyo-release-date-1236763105/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "RULES",
+      "discord_text": "UK actors union Equity to start streamer contract talks early next year",
+      "discord_urls": [
+        "https://deadline.com/2026/11/streamer-negotiation-equity-actors-union-contracts-next-year-1237227832"
+      ],
+      "pipeline_candidate": null
+    }
+  ]
+}

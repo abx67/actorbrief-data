@@ -1,0 +1,318 @@
+{
+  "edition_date": "2026-11-23",
+  "computed_at": "2026-12-06T18:00:48.102847-08:00",
+  "counts": {
+    "pipeline_selected": 8,
+    "discord_published": 10,
+    "matched": 5,
+    "false_positives": 3,
+    "false_negatives": 5,
+    "fn_breakdown": {
+      "in_extended": 1,
+      "dropped_by_selector": 3,
+      "scraper_gap": 1
+    }
+  },
+  "metrics": {
+    "precision": 0.625,
+    "recall": 0.5,
+    "f1": 0.5556,
+    "jaccard": 0.3846
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Deborah Ann Woll returns as Faye in Amazon's God of War series",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/god-of-war-tv-series-amazon-deborah-ann-woll-faye-1236955900"
+      ],
+      "pipeline": {
+        "title": "'God of War' Live-Action Series: Deborah Ann Woll to Reprise Faye Role\r\n From Video Games",
+        "url": "https://variety.com/2026/tv/news/god-of-war-tv-series-amazon-deborah-ann-woll-faye-1236955900/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": true,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Apple renews Ted Lasso for Season 5",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/ted-lasso-season-5-renewed-apple-tv-jason-sudeikis-1236956126"
+      ],
+      "pipeline": {
+        "title": "‘Ted Lasso’ Renewed for Season 5 at Apple TV, With Jason Sudeikis Returning",
+        "url": "https://variety.com/2026/tv/news/ted-lasso-season-5-renewed-apple-tv-jason-sudeikis-1236956126/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Only Murders in the Building S7 to shoot in New York",
+      "discord_urls": [
+        "https://deadline.com/2026/11/only-murders-in-the-building-new-york-return-season-7-1237231938"
+      ],
+      "pipeline": {
+        "title": "‘Only Murders In The Building’ Returning To New York For Likely Season 7",
+        "url": "https://deadline.com/2026/11/only-murders-in-the-building-new-york-return-season-7-1237231938/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Spielberg's Western sets Jessie Buckley, Cillian Murphy, Mark Rylance",
+      "discord_urls": [
+        "https://www.indiewire.com/news/breaking-news/steven-spielberg-paul-thomas-anderson-teaming-on-western-film-1235230075"
+      ],
+      "pipeline": {
+        "title": "Steven Spielberg Directing His First Western with Paul Thomas Anderson\r\n Writing the Script",
+        "url": "https://www.indiewire.com/news/breaking-news/steven-spielberg-paul-thomas-anderson-teaming-on-western-film-1235230075/",
+        "source": "Gmail (mail.indiewire.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "RULES",
+      "discord_text": "Academy rules AI film ineligible for Animated Feature",
+      "discord_urls": [
+        "https://www.indiewire.com/news/breaking-news/ai-film-gods-dont-give-gifts-ineligible-oscars-1235230159"
+      ],
+      "pipeline": {
+        "title": "AI Film 'Gods Don't Give Gifts' Deemed Ineligible by Academy for Best\r\n Animated Feature Oscar",
+        "url": "https://www.indiewire.com/news/breaking-news/ai-film-gods-dont-give-gifts-ineligible-oscars-1235230159/",
+        "source": "Gmail (mail.indiewire.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": true,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "Marvel’s ‘Avengers: Doomsday’ Won’t Screen for BAFTA, Golden Globes and Other Early Awards Groups to Guard Its Spoilers (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/awards/avengers-doomsday-skips-bafta-golden-globes-vfx-oscars-1236956302/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Billy Ray Joins Oscar Short Contender 'Magan's Fare,' Starring Barkhad\r\n Abdi, as Executive Producer",
+      "url": "https://www.indiewire.com/news/general-news/bill-ray-joins-oscar-contender-magans-fare-ep-1235230395/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": true,
+        "career": false,
+        "business": false,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "'The Odyssey' Leads Critics Choice Awards Below-the-Line Shortlists\r\n With 11 Mentions as 'Dune: Part Three' and 'La Bola Negra' Follow With Eight",
+      "url": "https://variety.com/2026/film/awards/critics-choice-awards-2027-below-the-line-shortlists-1236955558/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": true,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Hiroyuki Sanada joins Lionsgate's Naruto",
+      "discord_urls": [
+        "https://deadline.com/2026/11/shogun-hiroyuki-sanada-destin-daniel-cretton-naruto-movie-1237231404"
+      ],
+      "pipeline_candidate": {
+        "title": "‘Shōgun’ Star Hiroyuki Sanada Joins Destin Daniel Cretton’s ‘Naruto’ At Lionsgate",
+        "url": "https://deadline.com/2026/11/shogun-hiroyuki-sanada-destin-daniel-cretton-naruto-movie-1237231404/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Vanessa Ferlito, John Carroll Lynch, Ted Levine join Denzel Washington's new thriller",
+      "discord_urls": [
+        "https://deadline.com/2026/11/vanessa-ferlito-john-carroll-lynch-denzel-washington-1237231409"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Sadie Sandler to star in Netflix horror Malibu",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/sadie-sandler-netflix-horror-malibu-vertigo-happy-madison-1236761327"
+      ],
+      "pipeline_candidate": {
+        "title": "Sadie Sandler to Star in Netflix Horror Movie ‘Malibu’ From Vertigo, Happy Madison (Exclusive)",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/sadie-sandler-netflix-horror-malibu-vertigo-happy-madison-1236761327/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": true,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Dakota Johnson to star in Lionsgate's Tell Me Everything",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/dakota-johnson-tell-me-everything-lionsgate-spec-sale-1236956258"
+      ],
+      "pipeline_candidate": {
+        "title": "Lionsgate Lands Spec ‘Tell Me Everything’ With Dakota Johnson On Board To Star & Produce",
+        "url": "https://deadline.com/2026/11/dakota-johnson-tell-me-everything-lionsgate-1237231777/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "CASTING",
+      "discord_text": "Hooters: The Movie casts Owen Patrick Joyner, Kyle Clark, Audrey Trullinger",
+      "discord_urls": [
+        "https://deadline.com/2026/11/hooters-the-movie-sets-cast-1237232108"
+      ],
+      "pipeline_candidate": {
+        "title": "‘Hooters: The Movie’ Sets Owen Patrick Joyner, Kyle Clark & Audrey Trullinger",
+        "url": "https://deadline.com/2026/11/hooters-the-movie-sets-cast-1237232108/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}

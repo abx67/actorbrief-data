@@ -1,0 +1,348 @@
+{
+  "edition_date": "2026-11-24",
+  "computed_at": "2026-12-06T18:00:48.116640-08:00",
+  "counts": {
+    "pipeline_selected": 8,
+    "discord_published": 8,
+    "matched": 1,
+    "false_positives": 7,
+    "false_negatives": 7,
+    "fn_breakdown": {
+      "in_extended": 5,
+      "dropped_by_selector": 2,
+      "scraper_gap": 0
+    }
+  },
+  "metrics": {
+    "precision": 0.125,
+    "recall": 0.125,
+    "f1": 0.125,
+    "jaccard": 0.0667
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Disney greenlights Aquamarine series; Emma Roberts, Jake McDorman return",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/aquamarine-tv-series-disney-plus-emma-roberts-jake-mcdorman-1236957019"
+      ],
+      "pipeline": {
+        "title": "'Aquamarine' TV Series Greenlit at Disney+, Disney Channel",
+        "url": "https://variety.com/2026/tv/news/aquamarine-tv-series-disney-plus-emma-roberts-jake-mcdorman-1236957019/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "Frederick Wiseman's Complete Filmography to Be Distributed by Janus Films",
+      "url": "https://www.indiewire.com/news/general-news/frederick-wiseman-complete-works-distributed-janus-films-1235230945/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "‘The Hunger Games: Sunrise on the Reaping’: Creating Glenn Close’s Over-the-Top Looks by Leaning Into Drusilla’s ‘Narcissist’ Nature",
+      "url": "https://variety.com/2026/film/news/hunger-games-sunrise-reaping-drusilla-costumes-hair-makeup-1236955506/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "'The Secret Lives of Mormon Wives: Orange County' Renewed for Season 2 at Hulu",
+      "url": "https://variety.com/2026/tv/news/secret-lives-of-mormon-wives-orange-county-renewed-season-2-1236954749/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": true,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "In Joanna Natasegara’s Oscar Contender ‘The Disciple,’ Wu-Tang Clan Superfan Cilvaringz Morphs Into A Killer Bee",
+      "url": "https://deadline.com/2026/11/the-disciple-a-wu-tang-fable-director-joanna-natasegara-interview-1237232945/",
+      "source": "Deadline",
+      "_score": 1.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "‘Dancing With The Stars: The Next Pro’ Renewed For Season 2 At ABC & Prepares To Move Filming To LA",
+      "url": "https://deadline.com/2026/11/dancing-with-the-stars-the-next-pro-renewed-season-2-abc-la-1237233033/",
+      "source": "Deadline",
+      "_score": 1.5,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": true,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Black Friday Streaming Deals Offered By Disney+, HBO Max, Paramount+, Peacock & More",
+      "url": "https://deadline.com/2026/11/black-friday-streaming-deals-disney-hbo-max-paramount-peacock-1237231785/",
+      "source": "Deadline",
+      "_score": 1.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": true,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "The Extraordinary Music Worthy of an Extraordinary Life in ‘W.E.B. Du Bois: Rebel with a Cause’",
+      "url": "https://www.indiewire.com/features/craft/web-du-bois-rebel-with-a-cause-score-kathryn-bostic-1235230057/",
+      "source": "IndieWire",
+      "_score": 1.5,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": true,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": true
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "in_extended",
+      "discord_section": "CASTING",
+      "discord_text": "Kevin Kline joins Meryl Streep in Netflix's The Corrections",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/kevin-kline-meryl-streep-the-corrections-series-netflix-1236957061"
+      ],
+      "pipeline_candidate": {
+        "title": "Kevin Kline Reunites With Meryl Streep in 'The Corrections' Series at Netflix",
+        "url": "https://variety.com/2026/tv/news/kevin-kline-meryl-streep-the-corrections-series-netflix-1236957061/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Constance Wu, Macaulay Culkin, Ken Leung star in a new A24 film from Walter Woodman",
+      "discord_urls": [
+        "https://deadline.com/2026/11/constance-wu-macaulay-culkin-ethan-eng-a24-walter-woodman-1237232191"
+      ],
+      "pipeline_candidate": {
+        "title": "Constance Wu, Macaulay Culkin, Ken Leung & Ethan Eng Lead Walter Woodman’s A24 Pic",
+        "url": "https://deadline.com/2026/11/constance-wu-macaulay-culkin-ethan-eng-a24-walter-woodman-1237232191/",
+        "source": "Deadline",
+        "_score": 1.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "GloRilla makes her acting debut in Deon Taylor's Don't Open the Door",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/glorilla-acting-debut-dont-open-the-door-cast-armani-greer-1236956662"
+      ],
+      "pipeline_candidate": {
+        "title": "GloRilla to Make Acting Debut in Deon Taylor's Horror-Thriller 'Don't\r\n Open the Door,' Starring Armani Greer (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/glorilla-acting-debut-dont-open-the-door-cast-armani-greer-1236956662/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "GREENLIT",
+      "discord_text": "Amazon renews The Rings of Power for Season 4",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/lord-of-the-rings-rings-of-power-renewed-season-4-1236957049"
+      ],
+      "pipeline_candidate": {
+        "title": "‘Lord of the Rings: The Rings of Power’ Renewed for Season 4 at Amazon Prime Video",
+        "url": "https://variety.com/2026/tv/news/lord-of-the-rings-rings-of-power-renewed-season-4-1236957049/",
+        "source": "Variety",
+        "_score": 1.5,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "GREENLIT",
+      "discord_text": "Black Bear buys thriller Seeker, starring Cooper Tomlinson and Mika Abdalla",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/black-bear-seeker-cooper-tomlinson-mika-abdalla-1236957478"
+      ],
+      "pipeline_candidate": {
+        "title": "Black Bear Buys Thriller 'Seeker,' Starring 'Obsession's' Cooper\r\n Tomlinson and 'Off Campus' Actor Mika Abdalla (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/black-bear-seeker-cooper-tomlinson-mika-abdalla-1236957478/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": true,
+          "career": true,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "AWARDS",
+      "discord_text": "I See Buildings Fall Like Lightning tops BIFA craft winners, incl. casting",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/i-see-buildings-bifa-craft-award-winners-full-list-film-1236761903"
+      ],
+      "pipeline_candidate": {
+        "title": "‘I See Buildings Fall Like Lightning’ Tops British Independent Film Awards’ Craft Winners",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/i-see-buildings-bifa-craft-award-winners-full-list-film-1236761903/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "INDUSTRY",
+      "discord_text": "Netflix closes $380M deal for L.A.'s Radford Studio Center",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/netflix-closes-380-million-radford-studio-center-1236957311"
+      ],
+      "pipeline_candidate": {
+        "title": "Netflix Closes $380 Million Acquisition of Radford Studio Center",
+        "url": "https://variety.com/2026/film/news/netflix-closes-380-million-radford-studio-center-1236957311/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}

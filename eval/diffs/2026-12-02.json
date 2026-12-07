@@ -1,0 +1,332 @@
+{
+  "edition_date": "2026-12-02",
+  "computed_at": "2026-12-06T18:00:48.196429-08:00",
+  "counts": {
+    "pipeline_selected": 8,
+    "discord_published": 8,
+    "matched": 2,
+    "false_positives": 6,
+    "false_negatives": 6,
+    "fn_breakdown": {
+      "in_extended": 1,
+      "dropped_by_selector": 5,
+      "scraper_gap": 0
+    }
+  },
+  "metrics": {
+    "precision": 0.25,
+    "recall": 0.25,
+    "f1": 0.25,
+    "jaccard": 0.1429
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Netflix renews The Body for Season 2",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/the-body-renewed-season-2-netflix-1236963168"
+      ],
+      "pipeline": {
+        "title": "'The Body' Renewed for Season 2 at Netflix",
+        "url": "https://variety.com/2026/tv/news/the-body-renewed-season-2-netflix-1236963168/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 3,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "AWARDS",
+      "discord_text": "Your Mother Your Mother Your Mother leads Spirit Awards nominations with 7",
+      "discord_urls": [
+        "https://variety.com/2026/film/awards/spirit-awards-2027-nominations-your-mother-furious-1236961154"
+      ],
+      "pipeline": {
+        "title": "Spirit Awards 2027 Nominations: 'Your Mother Your Mother Your Mother'\r\n Leads With 7 Noms, 'Furious' Tops TV With 5",
+        "url": "https://variety.com/2026/film/awards/spirit-awards-2027-nominations-your-mother-furious-1236961154/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "'Paper Tiger' Producer Anthony Katagas Knows Only 'People as Talented\r\n and Prepared' as James Gray and Adam Driver Could Have Made This Movie",
+      "url": "https://www.indiewire.com/features/interviews/paper-tiger-producer-anthony-katagas-james-gray-adam-driver-1235232434/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "To Make Their 'Paper Tiger' Roar, James Gray and Adam Driver Had to\r\n First Find a Shared Motivation",
+      "url": "https://www.indiewire.com/features/interviews/paper-tiger-james-gray-adam-driver-shared-motivation-1235232401/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "New York Film Critics Circle Winners 2026: ‘You Can See Everything’ Named Best Film as Jeon Do-yeon, Antonio Banderas and More Take Acting Prizes",
+      "url": "https://variety.com/2026/film/awards/new-york-film-critics-circle-winners-2026-1236961688/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Emmay Entertainment Teams With AI Company Dashverse On Film & TV Slate; First Fruit Is Sci-Fi Project ‘Ascendance’",
+      "url": "https://deadline.com/2026/12/emmay-entertainment-dashverse-ai-film-tv-slate-1237237037/",
+      "source": "Deadline",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Oscar Contender ‘André Is An Idiot’ Documents One-Of-A-Kind Individual Who Responded To Cancer In Funniest Way",
+      "url": "https://deadline.com/2026/12/andre-is-an-idiot-director-tony-benna-interview-1237239114/",
+      "source": "Deadline",
+      "_score": 1.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "‘Abbott Elementary’ At Disneyland: Behind The Scenes As Cast Films 100th Episode At Happiest Place On Earth",
+      "url": "https://deadline.com/2026/12/abbott-elementary-behind-the-scenes-100th-episode-disneyland-1237238767/",
+      "source": "Deadline",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": true,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Emma D'Arcy joins Zendaya in Alex Garland's untitled A24 sci-fi film",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/emma-darcy-alex-garland-a24-zendaya-1236962467"
+      ],
+      "pipeline_candidate": {
+        "title": "Emma D'Arcy Joins Zendaya in Alex Garland's Untitled Sci-Fi Film at A24\r\n (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/emma-darcy-alex-garland-a24-zendaya-1236962467/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Grant Gustin to lead USA Network medical series Diplomatic Immunity",
+      "discord_urls": [
+        "https://deadline.com/2026/12/grant-gustin-usa-network-tv-series-diplomatic-immunity-1237238099"
+      ],
+      "pipeline_candidate": {
+        "title": "‘The Flash’ Alum Grant Gustin To Lead New USA Network Medical Series ‘Diplomatic Immunity’",
+        "url": "https://deadline.com/2026/12/grant-gustin-usa-network-tv-series-diplomatic-immunity-1237238099/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Felicity Huffman joins The Hunting Wives Season 3",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/hunting-wives-season-3-cast-felicity-huffman-1236963230"
+      ],
+      "pipeline_candidate": {
+        "title": "'Hunting Wives' Season 3 Casts Felicity Huffman",
+        "url": "https://variety.com/2026/tv/news/hunting-wives-season-3-cast-felicity-huffman-1236963230/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "GREENLIT",
+      "discord_text": "NBC develops murder-mystery series How to Kill a Crime Writer",
+      "discord_urls": [
+        "https://deadline.com/2026/12/how-to-kill-a-crime-writer-m-dickson-nbc-series-1237238933"
+      ],
+      "pipeline_candidate": {
+        "title": "‘How To Kill A Crime Writer’: M. Dickson Murder Mystery Series In Works At NBC",
+        "url": "https://deadline.com/2026/12/how-to-kill-a-crime-writer-m-dickson-nbc-series-1237238933/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "Eric Roth adapts Korean sci-fi story I'm Waiting for You for film",
+      "discord_urls": [
+        "https://deadline.com/2026/12/eric-roth-korean-sci-fi-story-im-waiting-for-you-film-1237238224"
+      ],
+      "pipeline_candidate": {
+        "title": "‘Dune’ Scribe Eric Roth Adapting Korean Sci-Fi Story ‘I’m Waiting For You’",
+        "url": "https://deadline.com/2026/12/eric-roth-korean-sci-fi-story-im-waiting-for-you-film-1237238224/",
+        "source": "Deadline",
+        "_score": 1.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "Project Hail Mary wins National Board of Review Best Film; John Malkovich, Scarlett Johansson win acting honors",
+      "discord_urls": [
+        "https://variety.com/2026/film/awards/national-board-of-review-winners-2026-project-hail-mary-1236962977"
+      ],
+      "pipeline_candidate": {
+        "title": "National Board of Review Picks ‘Project Hail Mary’ as Best Film of 2026",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/project-hail-mary-best-film-national-board-of-review-1236767757/",
+        "source": "The Hollywood Reporter",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}

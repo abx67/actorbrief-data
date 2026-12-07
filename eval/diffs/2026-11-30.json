@@ -1,0 +1,266 @@
+{
+  "edition_date": "2026-11-30",
+  "computed_at": "2026-12-06T18:00:48.153380-08:00",
+  "counts": {
+    "pipeline_selected": 8,
+    "discord_published": 6,
+    "matched": 3,
+    "false_positives": 5,
+    "false_negatives": 3,
+    "fn_breakdown": {
+      "in_extended": 2,
+      "dropped_by_selector": 1,
+      "scraper_gap": 0
+    }
+  },
+  "metrics": {
+    "precision": 0.375,
+    "recall": 0.5,
+    "f1": 0.4286,
+    "jaccard": 0.2727
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Aimee Lou Wood, Leslie Bibb, Jonny Lee Miller star in London revival of Four Dogs and a Bone",
+      "discord_urls": [
+        "https://variety.com/2026/theater/global/aimee-lou-wood-leslie-bibb-jonny-lee-miller-four-dogs-a-bone-1236959047"
+      ],
+      "pipeline": {
+        "title": "'White Lotus' stars Aimee Lou Wood and Leslie Bibb Reunite for ‘Four Dogs and a Bone’ London Revival, Jonny Lee Miller Also Joins Cast (EXCLUSIVE)",
+        "url": "https://variety.com/2026/theater/global/aimee-lou-wood-leslie-bibb-jonny-lee-miller-four-dogs-a-bone-1236959047/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Apple renews Bad Monkey for Season 3",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/bad-monkey-renewed-season-3-apple-tv-season-2-premiere-1236961225"
+      ],
+      "pipeline": {
+        "title": "'Bad Monkey' Renewed for Season 3 at Apple TV Ahead of Season 2 Premiere",
+        "url": "https://variety.com/2026/tv/news/bad-monkey-renewed-season-3-apple-tv-season-2-premiere-1236961225/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "AWARDS",
+      "discord_text": "The Invite wins Best Feature at the Gothams; Julianne Moore and John Malkovich win acting prizes",
+      "discord_urls": [
+        "https://variety.com/2026/film/awards/gotham-awards-winners-1236961168"
+      ],
+      "pipeline": {
+        "title": "Gotham Awards 2026 Winners: 'The Invite' Takes Best Feature as Julianne\r\n Moore, John Malkovich and More Take Acting Prizes",
+        "url": "https://variety.com/2026/film/awards/gotham-awards-winners-1236961168/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "How 'I Play Rocky' Star Anthony Ippolito Landed the Role That Changed His Life",
+      "url": "https://www.indiewire.com/features/interviews/i-play-rocky-anthony-ippolito-indiewire-honors-1235231252/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": true,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Oscar Nominee Yance Ford Joins ‘Buckskin’ Team; Award-Winning Film Explores Pioneering Forester & Entomologist Carroll B. Williams Jr.",
+      "url": "https://deadline.com/2026/11/buckskin-documentary-yance-ford-ep-1237236352/",
+      "source": "Deadline",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "‘Wild Horse Nine’: Read The Screenplay For Martin McDonagh’s Latest Tale Rooted In Where It’s Told",
+      "url": "https://deadline.com/2026/11/wild-horse-nine-script-martin-mcdonagh-screenplay-1237235115/",
+      "source": "Deadline",
+      "_score": 1.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Where to Watch Disney’s ‘Holiday Spectacular’ With ‘DWTS’ Cast, Aespa, Kelly Clarkson and More",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-disney-holiday-spectacular-2026-special-free-stream-1236765249/",
+      "source": "The Hollywood Reporter",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": true,
+        "career": false,
+        "business": true,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Everything New on Paramount+ in December 2026",
+      "url": "https://www.thewrap.com/creative-content/tv-shows/everything-new-on-paramount-december-2026/",
+      "source": "The Wrap",
+      "_score": 1.5,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": true,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "in_extended",
+      "discord_section": "CASTING",
+      "discord_text": "Sara Boustany, Babou Ceesay, Laith Nakli join Ramy Youssef's A24 comedy Martha & Muhammad",
+      "discord_urls": [
+        "https://deadline.com/2026/11/sara-boustany-joins-martha-and-muhammad-a24-1237235330"
+      ],
+      "pipeline_candidate": {
+        "title": "Sara Boustany, Babou Ceesay & Laith Nakli Latest To Join Ramy Youssef’s A24 Comedy ‘Martha & Muhammad’",
+        "url": "https://deadline.com/2026/11/sara-boustany-joins-martha-and-muhammad-a24-1237235330/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "GREENLIT",
+      "discord_text": "Netflix and Shondaland develop series Just For You",
+      "discord_urls": [
+        "https://deadline.com/2026/11/netflix-shondaland-just-for-you-dani-bernfeld-short-story-1237234992"
+      ],
+      "pipeline_candidate": {
+        "title": "Netflix & Shondaland Developing ‘Just For You’ Series Based On Dani Bernfeld Short Story",
+        "url": "https://deadline.com/2026/11/netflix-shondaland-just-for-you-dani-bernfeld-short-story-1237234992/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "INDUSTRY",
+      "discord_text": "Pam Abdy and Mike De Luca leave WB to launch a new Netflix production label",
+      "discord_urls": [
+        "https://deadline.com/2026/11/michael-de-luca-pam-abdy-netflix-1237235396"
+      ],
+      "pipeline_candidate": {
+        "title": "Pamela Abdy and Michael De Luca Join Netflix to Start New Production\r\n Label After Warner Bros. Exits",
+        "url": "https://variety.com/2026/film/news/netflix-michael-de-luca-pamela-abdy-production-company-1236915813/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}

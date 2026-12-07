@@ -1,0 +1,409 @@
+{
+  "edition_date": "2026-11-20",
+  "computed_at": "2026-12-05T00:00:34.523880-08:00",
+  "counts": {
+    "pipeline_selected": 8,
+    "discord_published": 13,
+    "matched": 1,
+    "false_positives": 7,
+    "false_negatives": 12,
+    "fn_breakdown": {
+      "in_extended": 4,
+      "dropped_by_selector": 4,
+      "scraper_gap": 4
+    }
+  },
+  "metrics": {
+    "precision": 0.125,
+    "recall": 0.0769,
+    "f1": 0.0952,
+    "jaccard": 0.05
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Teyana Taylor comedy at WB",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/teyana-taylor-sells-comedy-warner-bros-1236759425"
+      ],
+      "pipeline": {
+        "title": "Teyana Taylor Sells Female-Driven Comedy to Warner Bros. (Exclusive)",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/teyana-taylor-sells-comedy-warner-bros-1236759425/",
+        "source": "The Hollywood Reporter",
+        "_score": 1.5,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": true,
+          "business": true,
+          "awards": true,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "‘GTA 6’ Hits Massive $3.79 Billion in First-Day Sales",
+      "url": "https://variety.com/2026/gaming/news/gta-6-sales-billions-first-day-1236954198/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Robert Pattinson’s Bond Ascent: How Pricey Screen Tests and Amazon Execs Landed a Starry 007",
+      "url": "https://variety.com/2026/film/news/bond-robert-pattinson-screen-test-amazon-execs-1236954194/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Two Directors, One Oscar: Can Lord and Miller, Los Javis, Fielder and\r\n Oppenheim or the Esiri Brothers Break Through?",
+      "url": "https://variety.com/2026/film/awards/directing-duos-lord-miller-javis-fielder-oppenheim-oscars-1236952486/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "'Gilded Age' Scores Early Season 5 Renewal at HBO",
+      "url": "https://variety.com/2026/tv/news/gilded-age-renewed-season-5-hbo-1236953443/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": true,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Brooks Nader Joins ‘Playmates’ Movie at Searchlight (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/brooks-nader-playmates-movie-searchlight-1236952489/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "E. Lockhart, Gotham Group Tackling Fantasy Novel ‘The Curse Workers’ for 20th Television (Exclusive)",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/curse-workers-tv-show-1236759100/",
+      "source": "The Hollywood Reporter",
+      "_score": 1.5,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "‘Disclosure Day’ Did Its Biggest Stunts Practically, So the VFX Team Worked Hard to Look Invisible — Watch",
+      "url": "https://www.indiewire.com/features/craft/disclosure-day-vfx-craft-roundtables-1235229693/",
+      "source": "IndieWire",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "in_extended",
+      "discord_section": "CASTING",
+      "discord_text": "Lili Reinhart in talks for Polly Pocket",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/lili-reinhart-polly-pocket-movie-lily-collins-exit-1236954282"
+      ],
+      "pipeline_candidate": {
+        "title": "Lili Reinhart in Talks to Join ‘Polly Pocket’ Movie After Lily Collins Exit",
+        "url": "https://variety.com/2026/film/news/lili-reinhart-polly-pocket-movie-lily-collins-exit-1236954282/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "CASTING",
+      "discord_text": "Sterling K. Brown eyed for new Longlegs",
+      "discord_urls": [
+        "https://deadline.com/2026/11/sterling-k-brown-new-longlegs-movie-1237230255"
+      ],
+      "pipeline_candidate": {
+        "title": "Sterling K. Brown Eyed To Star Opposite Nicolas Cage In New ‘Longlegs’ Pic At Par",
+        "url": "https://deadline.com/2026/11/sterling-k-brown-new-longlegs-movie-1237230255/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Louis Garrel, Harry Lawtey join Airman",
+      "discord_urls": [
+        "https://deadline.com/2026/11/louis-garrel-harry-lawtey-ben-stiller-airman-1237229602"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "CASTING",
+      "discord_text": "Bruce Greenwood, Johnny Knoxville join Fake Skating",
+      "discord_urls": [
+        "https://deadline.com/2026/11/bruce-greenwood-johnny-knoxville-fake-skating-1237230348"
+      ],
+      "pipeline_candidate": {
+        "title": "Bruce Greenwood, Johnny Knoxville & Dylan Hawco Join ‘Fake Skating’ Adaptation At Sony",
+        "url": "https://deadline.com/2026/11/bruce-greenwood-johnny-knoxville-fake-skating-1237230348/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Madelyn Cline joins Serendipity",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/serendipity-reboot-cast-madelyn-cline-1236952550"
+      ],
+      "pipeline_candidate": {
+        "title": "'Outer Banks' Alum Madelyn Cline in Final Talks to Join New\r\n 'Serendipity' Movie (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/serendipity-reboot-cast-madelyn-cline-1236952550/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "MobLand S3 starts shooting",
+      "discord_urls": [
+        "https://variety.com/2026/tv/global/mobland-season-3-tom-hardy-helen-mirren-1236954158"
+      ],
+      "pipeline_candidate": {
+        "title": "'MobLand' Season 3 Starts Shooting With Tom Hardy, Helen Mirren and\r\n Pierce Brosnan",
+        "url": "https://variety.com/2026/tv/global/mobland-season-3-tom-hardy-helen-mirren-1236954158/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "Presumed Innocent S2 gets premiere date",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/presumed-innocent-season-2-release-date-trailer-1236953834"
+      ],
+      "pipeline_candidate": {
+        "title": "‘Presumed Innocent’ Season 2 Sets Premiere Date as Apple Releases Teaser With Rachel Brosnahan and Matthew Rhys",
+        "url": "https://variety.com/2026/tv/news/presumed-innocent-season-2-release-date-trailer-1236953834/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "HBO lands Issa Rae's Open",
+      "discord_urls": [
+        "https://deadline.com/2026/11/tracy-oliver-issa-rae-drama-open-hbo-open-marriage-1237229921"
+      ],
+      "pipeline_candidate": {
+        "title": "Tracy Oliver & Issa Rae Open-Marriage Drama ‘Open’ Lands At HBO",
+        "url": "https://deadline.com/2026/11/tracy-oliver-issa-rae-drama-open-hbo-open-marriage-1237229921/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "GREENLIT",
+      "discord_text": "Home Alone sequel with Culkin in works",
+      "discord_urls": [
+        "https://www.indiewire.com/news/breaking-news/home-alone-sequel-macaulay-culkin-seth-rogen-evan-goldberg-1235229735"
+      ],
+      "pipeline_candidate": {
+        "title": "A 'Home Alone' Legacyquel with Macaulay Culkin in Early Development\r\n with Seth Rogen and Evan Goldberg",
+        "url": "https://www.indiewire.com/news/breaking-news/home-alone-sequel-macaulay-culkin-seth-rogen-evan-goldberg-1235229735/",
+        "source": "Gmail (mail.indiewire.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "GREENLIT",
+      "discord_text": "28 Summers, The Rumor series at 20th TV",
+      "discord_urls": [
+        "https://deadline.com/2026/11/elin-hilderbrand-28-summers-the-rumor-tv-series-adaptation-1237229505"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "GREENLIT",
+      "discord_text": "Berk & Olsen action thriller at Lionsgate",
+      "discord_urls": [
+        "https://deadline.com/2026/11/dan-berk-robert-olsen-sell-pitch-lionsgate-1237230188"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "RULES",
+      "discord_text": "Trump backs federal film incentive",
+      "discord_urls": [
+        "https://deadline.com/2026/11/trump-federal-film-incentive-congress-1237230241"
+      ],
+      "pipeline_candidate": null
+    }
+  ]
+}

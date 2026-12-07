@@ -1,0 +1,284 @@
+{
+  "edition_date": "2026-11-19",
+  "computed_at": "2026-12-05T00:00:34.482834-08:00",
+  "counts": {
+    "pipeline_selected": 8,
+    "discord_published": 8,
+    "matched": 3,
+    "false_positives": 5,
+    "false_negatives": 5,
+    "fn_breakdown": {
+      "in_extended": 1,
+      "dropped_by_selector": 2,
+      "scraper_gap": 2
+    }
+  },
+  "metrics": {
+    "precision": 0.375,
+    "recall": 0.375,
+    "f1": 0.375,
+    "jaccard": 0.2308
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Brooks Nader joins Searchlight's Playmates",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/brooks-nader-playmates-movie-searchlight-1236952489"
+      ],
+      "pipeline": {
+        "title": "Brooks Nader Joins ‘Playmates’ Movie at Searchlight (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/brooks-nader-playmates-movie-searchlight-1236952489/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "HBO renews The Gilded Age early for Season 5",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/gilded-age-renewed-season-5-hbo-1236953443"
+      ],
+      "pipeline": {
+        "title": "'Gilded Age' Scores Early Season 5 Renewal at HBO",
+        "url": "https://variety.com/2026/tv/news/gilded-age-renewed-season-5-hbo-1236953443/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "20th Television is developing fantasy series The Curse Workers with E. Lockhart",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-news/curse-workers-tv-show-1236759100"
+      ],
+      "pipeline": {
+        "title": "E. Lockhart, Gotham Group Tackling Fantasy Novel ‘The Curse Workers’ for 20th Television (Exclusive)",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/curse-workers-tv-show-1236759100/",
+        "source": "The Hollywood Reporter",
+        "_score": 1.5,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "Two Directors, One Oscar: Can Lord and Miller, Los Javis, Fielder and\r\n Oppenheim or the Esiri Brothers Break Through?",
+      "url": "https://variety.com/2026/film/awards/directing-duos-lord-miller-javis-fielder-oppenheim-oscars-1236952486/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "'Rate It X' Restored: A Documentary Traversing American Sexism in the\r\n 1980s Returns to Theaters",
+      "url": "https://www.indiewire.com/news/general-news/rate-it-x-rerelease-documentary-theaters-1235229374/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Should the Oscars Keep Nominating Diane Warren?",
+      "url": "https://www.indiewire.com/awards/consider-this/should-the-oscars-keep-nominating-diane-warren-songs-1235229179/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "'I Play Rocky' Star P.J. Byrne Isn't a Scene-Stealer — He's Something Better",
+      "url": "https://www.indiewire.com/awards/consider-this/i-play-rocky-p-j-byrne-scene-stealer-irwin-winkler-1235228652/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Tilda Swinton, Mark Ruffalo, Jacques Audiard, and Others Join in\r\n Protest of Jafar Panahi's Prison Sentence",
+      "url": "https://www.indiewire.com/news/general-news/jafar-panahi-prison-protested-mark-ruffalo-tilda-swinton-1235229076/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Riley Keough joins the main cast of The Beast in Me Season 2; Aaron Paul will recur",
+      "discord_urls": [
+        "https://deadline.com/2026/11/the-beast-in-me-riley-keough-cast-aaron-paul-1237228831"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Jacob Batalon and Teagan Meredith join Disney's Lilo & Stitch 2",
+      "discord_urls": [
+        "https://deadline.com/2026/11/lilo-and-stitch-2-cast-jacob-batalon-teagan-meredith-1237229336"
+      ],
+      "pipeline_candidate": {
+        "title": "Teagan Meredith & Jacob Batalon Join Disney’s ‘Lilo & Stitch 2’",
+        "url": "https://deadline.com/2026/11/lilo-and-stitch-2-cast-jacob-batalon-teagan-meredith-1237229336/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Disney+ series Afterlife With Archie sets its Archie, Betty, Veronica, Jughead and Sabrina",
+      "discord_urls": [
+        "https://deadline.com/2026/11/after-life-with-main-archie-cast-disney-comics-1237228462"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "CASTING",
+      "discord_text": "Auli'i Cravalho joins the new Serendipity movie",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/serendipity-reboot-cast-aulii-cravalho-1236953411"
+      ],
+      "pipeline_candidate": {
+        "title": "New 'Serendipity' Movie Casts Auli‘i Cravalho (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/serendipity-reboot-cast-aulii-cravalho-1236953411/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "Amazon picks up rights for a new The Prisoner series",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-news/new-the-prisoner-series-in-the-works-amazon-1236759554"
+      ],
+      "pipeline_candidate": {
+        "title": "New ‘The Prisoner’ Series in the Works as Amazon Picks Up Rights (Exclusive)",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/new-the-prisoner-series-in-the-works-amazon-1236759554/",
+        "source": "The Hollywood Reporter",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}

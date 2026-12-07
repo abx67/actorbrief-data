@@ -1,0 +1,443 @@
+{
+  "edition_date": "2026-11-18",
+  "computed_at": "2026-12-05T00:00:34.434449-08:00",
+  "counts": {
+    "pipeline_selected": 16,
+    "discord_published": 7,
+    "matched": 2,
+    "false_positives": 14,
+    "false_negatives": 5,
+    "fn_breakdown": {
+      "in_extended": 0,
+      "dropped_by_selector": 5,
+      "scraper_gap": 0
+    }
+  },
+  "metrics": {
+    "precision": 0.125,
+    "recall": 0.2857,
+    "f1": 0.1739,
+    "jaccard": 0.0952
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Return of the Living Dead sequel heads into production, with Johnny Knoxville in the cast",
+      "discord_urls": [
+        "https://deadline.com/2026/11/return-of-the-living-dead-sequel-in-works-johnny-knoxville-1237227914"
+      ],
+      "pipeline": {
+        "title": "Johnny Knoxville Among Cast Disinterring For ‘Return Of The Living Dead’ Sequel",
+        "url": "https://deadline.com/2026/11/return-of-the-living-dead-sequel-in-works-johnny-knoxville-1237227914/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "fuzzy_title",
+      "match_score": 0.85,
+      "discord_section": "AWARDS",
+      "discord_text": "IDA Documentary Awards nominations are out; Concrete Land leads with six",
+      "discord_urls": [
+        "https://www.indiewire.com/awards/results/ida-documentary-awards-nominations-2026-full-list-1235228889"
+      ],
+      "pipeline": {
+        "title": "IDA Documentary Awards 2026 Nominations: 'You Can See Everything,'\r\n 'Concrete Land,' and More Earn Nods",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc0txVV9pcXVPbmVoQmRIRkV6SUFWSzZPU2M5ekE0S2tnYXRVSlhwYzdhTEx4UUtMRTlrOGZMeWpVR3dpX01XWl9Yb2lZOHFqUGhCaFVHUnJsSGZvcndaWk5Dbkwtbm1OOXlsU2R5NmJyd2hkS2dmTUIwM28yRXRScWZwY3pIM096d1pZemQxSFlCVzEtem9oazlRQXg5ZERLS0FMVg?oc=5",
+        "source": "Gmail (mail.indiewire.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "Netflix Eyes Return to Cannes After 10 Years as Festival Lobbies for Joel Coen’s ‘Jack of Spades,’ Starring Josh O’Connor",
+      "url": "https://variety.com/2026/film/global/netflix-return-to-cannes-joel-coen-jack-of-spades-1236948245/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": true,
+        "career": false,
+        "business": true,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "The Next Bond Villain: From Idris Elba to Kristen Stewart, 22 Actors\r\n Who Should Face Off Against Robert Pattinson",
+      "url": "https://variety.com/lists/robert-pattinson-james-bond-villains-actors-picks/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "'The Further Mis-Adventures of Cliff Booth' Throws Netflix's Oscar\r\n Campaign a Curveball",
+      "url": "https://www.indiewire.com/awards/predictions/further-mis-adventures-cliff-booth-netflix-oscar-chances-1235228865/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": true,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "The Brits Are (Finally) Subverting the Cozy Crime Craze",
+      "url": "https://www.indiewire.com/features/commentary/brits-subverting-cozy-crime-bookish-ludwig-death-valley-1235227299/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Willie Geist Will Exit MS NOW's 'Morning Joe' After Nearly 20 Years for\r\n Expanded Role at NBC's 'Today'",
+      "url": "https://variety.com/2026/tv/news/willie-geist-exit-morning-joe-today-1236948203/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": true,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Moshe Rosenthal on Directing Queer Oscar Contender ‘Tell Me Everything’: ‘Certain Films Open a Door in Your Heart for Your Own Memories’",
+      "url": "https://variety.com/2026/film/news/moshe-rosenthal-tell-me-everything-queer-drama-oscars-1236950102/",
+      "source": "Variety",
+      "_score": 1.5,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Fourth ‘Terminal List’ Show in the Works at Prime Video",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/fourth-terminal-list-show-development-prime-video-1236756502/",
+      "source": "The Hollywood Reporter",
+      "_score": 1.5,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Awards Season Calendar 2026-2027: Every Key Date on the Road to the Oscars",
+      "url": "https://variety.com/lists/awards-season-calendar-2026-2027-oscars-golden-globes-dates/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Carrie Coon, Nia Long and Women of Awards Season Talk Personal Stories, Playing Real-Life People and More at Variety’s High Tea",
+      "url": "https://variety.com/page/2/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Gordon Ramsay Turns Up the Heat: Why He’s ‘Allergic’ to Air Fryers, Hates the Word ‘Famous’ and Thinks Paris Is the Most Overrated Food City",
+      "url": "https://variety.com/2026/tv/news/gordon-ramsay-interview-air-fryers-paris-1236952081/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Elon Musk Has Invested in Skydance, David Ellison Confirms: 'To Have\r\n Him as a Shareholder Is an Honor'",
+      "url": "https://variety.com/2026/tv/news/elon-musk-invested-skydance-david-ellison-dealbook-conference-1236951800/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Harry Styles, Billie Eilish, Sam Fender and Cher to Headline\r\n Glastonbury Festival",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNREwzT2xoUHo4enhYaFZvM1U0TmtscTFrWmJibjRjd2t4YlRlSVRBQk5MTVdwM2s2X0pLLWYzNDZjS1RhWDJVNnNweXZGaFktNG9VSkoxYlpfRUlZa0ZfeVFfc29PaldsZnBLZGd2WjB2SmtuMXF0MDFaeW1hMkZzbkVwTlVIMUNJa0NnZzI3LXFyVXlrUVVEcGRFcmJ4cFpGZU1YeWJBVTdfaHFIZGgyaQ?oc=5",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "How to Watch the 2026 CMA Awards on TV and Streaming",
+      "url": "https://www.thewrap.com/creative-content/music/where-to-watch-cma-awards-2026-taylor-swift-performance/",
+      "source": "The Wrap",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Christopher Nolan and Guillermo del Toro Break Down ‘The Odyssey’ Monsters and AI’s Limitations with Production VFX Supervisor Andrew Jackson",
+      "url": "https://www.indiewire.com/news/general-news/christopher-nolan-guillermo-del-toro-the-odyssey-vfx-1235228482/",
+      "source": "IndieWire",
+      "_score": 1.5,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": true,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Vin Diesel will star in Amazon action film Burial Hill",
+      "discord_urls": [
+        "https://deadline.com/2026/11/vin-diesel-cast-action-movie-burial-hill-amazon-big-deal-1237227833"
+      ],
+      "pipeline_candidate": {
+        "title": "Vin Diesel To Star In Original Action Movie ‘Burial Hill’ From ‘Caine’ Writer & ‘Luther’ Director; Amazon Striking Big Deal",
+        "url": "https://deadline.com/2026/11/vin-diesel-cast-action-movie-burial-hill-amazon-big-deal-1237227833/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": true,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Chris Pratt will star in Paramount sci-fi drama The Traveler",
+      "discord_urls": [
+        "https://deadline.com/2026/11/chris-pratt-the-traveler-paramount-pictures-1237228625"
+      ],
+      "pipeline_candidate": {
+        "title": "Chris Pratt To Star In Paramount’s Feature Take Of Joseph Eckert Novel ‘The Traveler’",
+        "url": "https://deadline.com/2026/11/chris-pratt-the-traveler-paramount-pictures-1237228625/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Michelle Monaghan and Justin Theroux will star in Blumhouse's Sleepover",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/michelle-monaghan-justin-theroux-sleepover-blumhouse-atomic-1236952362"
+      ],
+      "pipeline_candidate": {
+        "title": "Michelle Monaghan and Justin Theroux to Star in ‘Sleepover’ From Blumhouse Atomic and Universal",
+        "url": "https://variety.com/2026/film/news/michelle-monaghan-justin-theroux-sleepover-blumhouse-atomic-1236952362/",
+        "source": "Variety",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "RULES",
+      "discord_text": "A federal film incentive would benefit New York, New Jersey and Georgia most",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/u-s-film-incentive-new-york-new-jersey-georgia-1236950957"
+      ],
+      "pipeline_candidate": {
+        "title": "A U.S. Film Incentive Would Help These Three States Most of All",
+        "url": "https://variety.com/2026/film/news/u-s-film-incentive-new-york-new-jersey-georgia-1236950957/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": true,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "INDUSTRY",
+      "discord_text": "Skydance is merging Warner Bros. TV and Paramount TV Studios",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-news/skydance-combining-warner-bros-tv-paramount-tv-studios-1236758476"
+      ],
+      "pipeline_candidate": {
+        "title": "Warner Bros. TV, Paramount TV Studios to Combine as a Single Mega-Studio",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/skydance-combining-warner-bros-tv-paramount-tv-studios-1236758476/",
+        "source": "The Hollywood Reporter",
+        "_score": 1.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}

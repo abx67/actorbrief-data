@@ -1,0 +1,361 @@
+{
+  "edition_date": "2026-12-03",
+  "computed_at": "2026-12-06T18:00:48.233181-08:00",
+  "counts": {
+    "pipeline_selected": 8,
+    "discord_published": 13,
+    "matched": 4,
+    "false_positives": 4,
+    "false_negatives": 9,
+    "fn_breakdown": {
+      "in_extended": 2,
+      "dropped_by_selector": 3,
+      "scraper_gap": 4
+    }
+  },
+  "metrics": {
+    "precision": 0.5,
+    "recall": 0.3077,
+    "f1": 0.381,
+    "jaccard": 0.2353
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "David Jonsson, Paul Dano star in I Am the River",
+      "discord_urls": [
+        "https://deadline.com/2026/12/david-jonsson-paul-dano-i-am-the-river-1237238733"
+      ],
+      "pipeline": {
+        "title": "David Jonsson & Paul Dano To Star In Psychological Horror Pic ‘I Am The River’",
+        "url": "https://deadline.com/2026/12/david-jonsson-paul-dano-i-am-the-river-1237238733/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "CBS renews NCIS: New York and Cupertino",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/ncis-new-york-cupertino-renewed-season-2-cbs-1236964549"
+      ],
+      "pipeline": {
+        "title": "'NCIS: New York' and 'Cupertino' Renewed at CBS for Season 2",
+        "url": "https://variety.com/2026/tv/news/ncis-new-york-cupertino-renewed-season-2-cbs-1236964549/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Critical Role sets Exandria movie",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/critical-role-movie-live-action-exandria-fox-1236964504"
+      ],
+      "pipeline": {
+        "title": "Critical Role Sets Live-Action 'Exandria' Movie",
+        "url": "https://variety.com/2026/film/news/critical-role-movie-live-action-exandria-fox-1236964504/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": true,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "INDUSTRY",
+      "discord_text": "YouTube lands Oscars rights for $415M",
+      "discord_urls": [
+        "https://deadline.com/2026/12/youtube-oscars-streaming-deal-pay-cut-disney-1237240308"
+      ],
+      "pipeline": {
+        "title": "YouTube Snags Oscars for $415 Million As Academy Accepts Big Pay Cut From Disney Era",
+        "url": "https://deadline.com/2026/12/youtube-oscars-streaming-deal-pay-cut-disney-1237240308/",
+        "source": "Deadline",
+        "_score": 1.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": true,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "Why Quentin Tarantino Is Walking Back His 10-Film Rule",
+      "url": "https://www.indiewire.com/features/podcast/why-quentin-tarantino-backtracking-10-movie-rule-1235232827/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Will a Hollywood Tax Credit Be Ripe for Fraud?",
+      "url": "https://variety.com/2026/film/news/hollywood-tax-credit-fraud-guardrails-1236962587/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": true,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Katie Holmes & Joshua Jackson Love Story ‘Happy Hours’ Getting U.S. & Canadian Release",
+      "url": "https://deadline.com/2026/12/katie-holmes-joshua-jackson-movie-happy-hours-us-release-1237239421/",
+      "source": "Deadline",
+      "_score": 1.5,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Miky Lee, Janet Yang and Dominic Ng Board Cannes Competition Short ‘The Dream Is a Snail’ as Executive Producers (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/miky-lee-janet-yang-cannes-short-dream-is-a-snail-1236965150/",
+      "source": "Variety",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Chiwetel Ejiofor joins Netflix's Trigger Point",
+      "discord_urls": [
+        "https://deadline.com/2026/12/chiwetel-ejiofor-joins-trigger-point-netflix-1237239605"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Richard Jenkins to lead Netflix's So Far Gone",
+      "discord_urls": [
+        "https://deadline.com/2026/12/richard-jenkins-cast-netflix-series-so-far-gone-1237239278"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Ebon Moss-Bachrach, Glenn Close lead Bob's Burgers creator's Hulu toon",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/bobs-burgers-new-series-hulu-ebon-moss-bachrach-glenn-close-1236963897"
+      ],
+      "pipeline_candidate": {
+        "title": "‘Bob’s Burgers’ Creator Sets New Animated Series at Hulu Starring Ebon Moss-Bachrach and Glenn Close",
+        "url": "https://variety.com/2026/tv/news/bobs-burgers-new-series-hulu-ebon-moss-bachrach-glenn-close-1236963897/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Lucy Hale, Vincent Regan lead The Watchtower",
+      "discord_urls": [
+        "https://deadline.com/2026/12/lucy-hale-starring-in-the-watchtower-thriller-1237239434"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Adrian Grenier to star in series Self Custody",
+      "discord_urls": [
+        "https://deadline.com/2026/12/adrian-grenier-cast-bitcoin-thriller-series-self-custody-1237239449"
+      ],
+      "pipeline_candidate": {
+        "title": "Adrian Grenier Attached To Star In Bitcoin Thriller Series ‘Self Custody’ With ‘House Of Lies’ Creator Matthew Carnahan As Showrunner",
+        "url": "https://deadline.com/2026/12/adrian-grenier-cast-bitcoin-thriller-series-self-custody-1237239449/",
+        "source": "Deadline",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "GREENLIT",
+      "discord_text": "Apple adapts Sanderson's Mistborn",
+      "discord_urls": [
+        "https://deadline.com/2026/12/north-road-company-brandon-sanderson-mistborn-apple-1237240201"
+      ],
+      "pipeline_candidate": {
+        "title": "Chernin Entertainment To Produce Feature Adaptation Of Brandon Sanderson’s ‘Mistborn’ Book Series For Apple",
+        "url": "https://deadline.com/2026/12/north-road-company-brandon-sanderson-mistborn-apple-1237240201/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "J.J. Abrams develops Magic Castle at Sony",
+      "discord_urls": [
+        "https://deadline.com/2026/12/j-j-abrams-bad-robot-magic-castle-movie-joe-cornish-1237239879"
+      ],
+      "pipeline_candidate": {
+        "title": "J.J. Abrams, Bad Robot & Sony Prepping ‘Magic Castle’ Pic; Joe Cornish Scripting",
+        "url": "https://deadline.com/2026/12/j-j-abrams-bad-robot-magic-castle-movie-joe-cornish-1237239879/",
+        "source": "Deadline",
+        "_score": 1.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "RULES",
+      "discord_text": "GOP hearing set on federal film tax credit",
+      "discord_urls": [
+        "https://deadline.com/2026/12/federal-tax-credit-hearing-set-trump-1237240450"
+      ],
+      "pipeline_candidate": {
+        "title": "Federal Film Tax Credit Gets Jump-Start As GOP Sets Eleventh-Hour Hearing Ahead Of Shutdown Deadline",
+        "url": "https://deadline.com/2026/12/federal-tax-credit-hearing-set-trump-1237240450/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": true,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "RULES",
+      "discord_text": "NYC launches $3M indie film fund",
+      "discord_urls": [
+        "https://deadline.com/2026/12/nyc-indie-filmmaker-fund-permitting-production-boom-1237239073"
+      ],
+      "pipeline_candidate": null
+    }
+  ]
+}

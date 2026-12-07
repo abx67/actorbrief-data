@@ -1,0 +1,341 @@
+{
+  "edition_date": "2026-12-01",
+  "computed_at": "2026-12-06T18:00:48.175123-08:00",
+  "counts": {
+    "pipeline_selected": 8,
+    "discord_published": 9,
+    "matched": 2,
+    "false_positives": 6,
+    "false_negatives": 7,
+    "fn_breakdown": {
+      "in_extended": 2,
+      "dropped_by_selector": 4,
+      "scraper_gap": 1
+    }
+  },
+  "metrics": {
+    "precision": 0.25,
+    "recall": 0.2222,
+    "f1": 0.2353,
+    "jaccard": 0.1333
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Dove Cameron joins The Hunting Wives Season 3",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/hunting-wives-season-3-cast-dove-cameron-1236962322"
+      ],
+      "pipeline": {
+        "title": "'Hunting Wives' Season 3 Casts Dove Cameron",
+        "url": "https://variety.com/2026/tv/news/hunting-wives-season-3-cast-dove-cameron-1236962322/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Black Bear reteams with Wicker filmmakers on The Repossession",
+      "discord_urls": [
+        "https://www.indiewire.com/news/breaking-news/wicker-filmmakers-making-horror-comedy-the-repossession-1235232081"
+      ],
+      "pipeline": {
+        "title": "'Wicker' Filmmakers Reuniting with Black Bear on Horror Comedy 'The\r\n Repossession'",
+        "url": "https://www.indiewire.com/news/breaking-news/wicker-filmmakers-making-horror-comedy-the-repossession-1235232081/",
+        "source": "Gmail (mail.indiewire.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "Remembering Michael Caine's Best Roles: 'Hannah and Her Sisters,'\r\n 'Muppet Christmas Carol,' 'The Prestige,' and More",
+      "url": "https://www.indiewire.com/lists/michael-caine-best-movies-roles-remembered/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "'The Invite' Wins Best Feature at 2026 Gotham Film Awards — Complete Winners List",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTjF5OWs3ZFk4OUVXMGhJdUJydVlWcjJKX0lkMDVDUHBzRFdDdE80V2sySU9TRzVYS2wwU0szVnRxRWRUM2piUE5oY19DZkJsODJBdDBxYl9MaXlRaWV1Q2J0MWNaWGxtZ0g0bnhkZmhfVFBtem1Oa0FkelhIZkt4MWV4UU9lamJ4Nk5fUDhuYXAxdnM?oc=5",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Ben Stiller Boards Short ‘The Music Store’ as Executive Producer (Exclusive)",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/ben-stiller-boards-short-the-music-store-1236766169/",
+      "source": "The Hollywood Reporter",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Cara Delevingne and Mike Colter to Announce 2027 Golden Globe Nominees",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/2027-golden-globe-nominations-cara-delevingne-mike-colter-1236765870/",
+      "source": "The Hollywood Reporter",
+      "_score": 1.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "‘South Park’ Returns to HBO Max, Will Stream Co-Exclusively With Paramount+",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/south-park-hbo-max-stream-co-exclusively-paramount-1236766567/",
+      "source": "The Hollywood Reporter",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": true,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "‘CMA Country Christmas’ Returns for 2026: Where to Watch the Holiday Special Online",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-cma-country-christmas-2026-tv-special-free-streaming-1236766347/",
+      "source": "The Hollywood Reporter",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "in_extended",
+      "discord_section": "CASTING",
+      "discord_text": "Carmela Zumbado, Chloe Bailey join Starz's Power: Legacy as series regulars",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-news/starzs-power-legacy-carmela-zumbado-chloe-bailey-1236766690"
+      ],
+      "pipeline_candidate": {
+        "title": "Starz’s ‘Power: Legacy’ Adds Series Regulars, Including Carmela Zumbado and Chloe Bailey",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/starzs-power-legacy-carmela-zumbado-chloe-bailey-1236766690/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Nick Robinson circling Apple rom-com In the Olympic Village",
+      "discord_urls": [
+        "https://deadline.com/2026/12/nick-robinson-to-star-in-the-olympic-village-apple-1237237559"
+      ],
+      "pipeline_candidate": {
+        "title": "Nick Robinson To Star In Apple Rom-Com ‘In The Olympic Village’ Reuniting Marc Webb With ‘(500) Days Of Summer’ Scribes",
+        "url": "https://deadline.com/2026/12/nick-robinson-to-star-in-the-olympic-village-apple-1237237559/",
+        "source": "Deadline",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "HBO dates every episode of Harry Potter, with a two-episode premiere",
+      "discord_urls": [
+        "https://variety.com/2026/tv/global/harry-potter-hbo-release-dates-episodes-1236961724"
+      ],
+      "pipeline_candidate": {
+        "title": "‘Harry Potter’: HBO Sets Release Dates for All Episodes, Including Two-Episode Premiere",
+        "url": "https://variety.com/2026/tv/global/harry-potter-hbo-release-dates-episodes-1236961724/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "Apple sets March premiere for The Studio Season 2",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/the-studio-season-2-release-date-teaser-1236961620"
+      ],
+      "pipeline_candidate": {
+        "title": "‘The Studio’ Season 2 Sets Release Date as Teaser Reveals Emma Stone, Paul Rudd, A$AP Rocky and More Guest Stars",
+        "url": "https://variety.com/2026/tv/news/the-studio-season-2-release-date-teaser-1236961620/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "GREENLIT",
+      "discord_text": "FX renews The Drop: A Snowfall Saga for Season 2",
+      "discord_urls": [
+        "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585"
+      ],
+      "pipeline_candidate": {
+        "title": "‘The Drop: A Snowfall Saga’ Renewed For Season 2 At FX",
+        "url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "You Can See Everything wins NYFCC Best Film; Jeon Do-yeon, John Turturro win lead acting",
+      "discord_urls": [
+        "https://variety.com/2026/film/awards/new-york-film-critics-circle-winners-2026-1236961688"
+      ],
+      "pipeline_candidate": {
+        "title": "New York Film Critics Circle Winners 2026: ‘You Can See Everything’ Named Best Film as Jeon Do-yeon, Antonio Banderas and More Take Acting Prizes",
+        "url": "https://variety.com/2026/film/awards/new-york-film-critics-circle-winners-2026-1236961688/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "RULES",
+      "discord_text": "Congress races to pass a federal film and TV tax incentive",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/business/business-news/congress-race-to-pass-a-massive-film-and-tv-tax-incentive-1236765612"
+      ],
+      "pipeline_candidate": null
+    }
+  ]
+}

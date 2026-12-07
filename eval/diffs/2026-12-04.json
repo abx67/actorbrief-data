@@ -1,0 +1,538 @@
+{
+  "edition_date": "2026-12-04",
+  "computed_at": "2026-12-06T18:00:48.317558-08:00",
+  "counts": {
+    "pipeline_selected": 8,
+    "discord_published": 22,
+    "matched": 6,
+    "false_positives": 2,
+    "false_negatives": 16,
+    "fn_breakdown": {
+      "in_extended": 3,
+      "dropped_by_selector": 8,
+      "scraper_gap": 5
+    }
+  },
+  "metrics": {
+    "precision": 0.75,
+    "recall": 0.2727,
+    "f1": 0.4,
+    "jaccard": 0.25
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Lily Collins is Audrey Hepburn in Golightly",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/gia-coppola-lily-collins-breakfast-at-tiffanys-golightly-1236965243"
+      ],
+      "pipeline": {
+        "title": "Gia Coppola to Direct Lily Collins as Audrey Hepburn in 'Breakfast at\r\n Tiffany's' Making-of Movie 'Golightly'",
+        "url": "https://variety.com/2026/film/news/gia-coppola-lily-collins-breakfast-at-tiffanys-golightly-1236965243/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Adewale Akinnuoye-Agbaje, Troy Kotsur join The Journeyman",
+      "discord_urls": [
+        "https://deadline.com/2026/12/adewale-akinnuoye-agbaje-troy-kotsur-join-journeyman-1237240546"
+      ],
+      "pipeline": {
+        "title": "Adewale Akinnuoye-Agbaje & Troy Kotsur Join Patrick Schwarzenegger & Leslie Grace In ‘The Journeyman’",
+        "url": "https://deadline.com/2026/12/adewale-akinnuoye-agbaje-troy-kotsur-join-journeyman-1237240546/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Billy Ray Cyrus, Jason Earles lead Clyde",
+      "discord_urls": [
+        "https://deadline.com/2026/12/billy-ray-cyrus-jason-earles-clyde-hannah-montana-creator-1237241285"
+      ],
+      "pipeline": {
+        "title": "Billy Ray Cyrus & Jason Earles To Headline Music-Themed Sitcom ‘Clyde’, Reuniting With ‘Hannah Montana’ Co-Creator Barry O’Brien",
+        "url": "https://deadline.com/2026/12/billy-ray-cyrus-jason-earles-clyde-hannah-montana-creator-1237241285/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "AWARDS",
+      "discord_text": "The Odyssey leads Critics Choice nominations with a record 19",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/critics-choice-awards-2027-nominations-full-list-1236965818"
+      ],
+      "pipeline": {
+        "title": "Critics Choice Awards 2027 Nominations: (Updating Live)",
+        "url": "https://variety.com/2026/film/news/critics-choice-awards-2027-nominations-full-list-1236965818/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "AWARDS",
+      "discord_text": "Concrete Land wins top IDA Documentary Award",
+      "discord_urls": [
+        "https://deadline.com/2026/12/2026-ida-documentary-awards-winners-list-1237241392"
+      ],
+      "pipeline": {
+        "title": "IDA Documentary Awards: ‘Concrete Land’ Takes Top Award; ‘A Fox Under A Pink Moon,’ ‘American Doctor,’ ‘Rehearsals For A Revolution’ Claim Prizes",
+        "url": "https://deadline.com/2026/12/2026-ida-documentary-awards-winners-list-1237241392/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "RULES",
+      "discord_text": "Emmys change guest acting rules and add generative-AI language",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-news/2027-emmy-rule-changes-guest-acting-generative-ai-docs-1236769551"
+      ],
+      "pipeline": {
+        "title": "Emmys Tweak Guest Acting Rules, Add Specific Language Around Generative AI to Doc/Nonfiction Categories and Set 2027 Dates",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/2027-emmy-rule-changes-guest-acting-generative-ai-docs-1236769551/",
+        "source": "The Hollywood Reporter",
+        "_score": 0.5,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": true,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "'Spider-Man: Brand New Day' Adds New Scenes Ahead of 'Doomsday': Doctor\r\n Doom Captures [SPOILER] and an 'X-Men' Villain Emerges",
+      "url": "https://variety.com/2026/film/news/spider-man-brand-new-day-doctor-strange-doom-x-men-1236904605/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Why Denis Villeneuve and Zendaya Could Finally Break Through at the Oscars With ‘Dune: Part Three’",
+      "url": "https://variety.com/2026/film/awards/denis-villenueve-zendaya-dune-3-oscars-chances-1236965157/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": -1,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": true,
+        "business": false,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "in_extended",
+      "discord_section": "CASTING",
+      "discord_text": "Elisabeth Moss leads The Break-In",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-news/elisabeth-moss-the-break-in-peacock-1236769745"
+      ],
+      "pipeline_candidate": {
+        "title": "Elisabeth Moss to Lead ‘The Break-In’ Limited Series at Peacock",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/elisabeth-moss-the-break-in-peacock-1236769745/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Courteney Cox stars in Dorothea",
+      "discord_urls": [
+        "https://deadline.com/2026/12/courteney-cox-dorothea-puente-netflix-jenny-bicks-1237241024"
+      ],
+      "pipeline_candidate": {
+        "title": "Courteney Cox to Play Serial Killer Dorothea Puente in Developing Netflix Series",
+        "url": "https://variety.com/2026/tv/news/courteney-cox-dorothea-puente-netflix-show-1236966177/",
+        "source": "Variety",
+        "_score": 1.5,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "CASTING",
+      "discord_text": "Meghann Fahy leads Smokeshow",
+      "discord_urls": [
+        "https://deadline.com/2026/12/meghann-fahy-smokeshow-series-netflix-david-e-kelley-1237241237"
+      ],
+      "pipeline_candidate": {
+        "title": "Meghann Fahy To Headline ‘Smokeshow’ Series Adaptation In Works At Netflix; David E. Kelley To Exec Produce",
+        "url": "https://deadline.com/2026/12/meghann-fahy-smokeshow-series-netflix-david-e-kelley-1237241237/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Jeffrey Dean Morgan joins Denzel's new thriller",
+      "discord_urls": [
+        "https://deadline.com/2026/12/jeffrey-dean-morgan-denzel-washington-christopher-mcquarrie-1237240445"
+      ],
+      "pipeline_candidate": {
+        "title": "Jeffrey Dean Morgan Joins Denzel Washington In Christopher McQuarrie Thriller For United Artists",
+        "url": "https://deadline.com/2026/12/jeffrey-dean-morgan-denzel-washington-christopher-mcquarrie-1237240445/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Alec Baldwin joins Martha & Muhammad",
+      "discord_urls": [
+        "https://deadline.com/2026/12/alec-baldwin-ramy-youssef-martha-muhammad-1237240823"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Murray Bartlett joins Trigger Point",
+      "discord_urls": [
+        "https://deadline.com/2026/12/trigger-point-netflix-series-cast-murray-bartlett-1237240111"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Bo Bragason joins In the Olympic Village",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/legend-of-zelda-bo-bragason-apple-in-the-olympic-village-1236965757"
+      ],
+      "pipeline_candidate": {
+        "title": "'Legend of Zelda' Star Bo Bragason Joins Nick Robinson in Apple Rom-Com\r\n 'In the Olympic Village'",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVGM2RnJpcHNIZXNydHBkQzE1dHJNNWtVUGhVQ1ZqMU9RdW1oM2k4QWhmM0RBSFFKWVF2SExHT0YxWEdZQnoxTW5mZ1J5WTBSV1MwaXJUWTBiRmt3c3NQbjRuWlBHQVNMRE8xb3FQVUJSY0dKQzV1aTFhWDBEVzg0b2k3NDNCZHdnd3lHMmE0Z3E5MDhQY1VyVjlzVE5QeXZGSHY1cWJB?oc=5",
+        "source": "Gmail (mail.variety.com)",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Tom Sturridge, Théodore Pellerin join HBO's The Chain",
+      "discord_urls": [
+        "https://deadline.com/2026/12/the-chain-tv-series-hbo-tom-sturridge-theodore-pellerin-1237240261"
+      ],
+      "pipeline_candidate": {
+        "title": "HBO’s ‘The Chain’ Casts Tom Sturridge & Théodore Pellerin",
+        "url": "https://deadline.com/2026/12/the-chain-tv-series-hbo-tom-sturridge-theodore-pellerin-1237240261/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Josh Finan joins Wes Anderson's next film",
+      "discord_urls": [
+        "https://deadline.com/2026/12/new-wes-anderson-movie-cast-josh-finan-1237240963"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "CASTING",
+      "discord_text": "Sean Astin, Lil Rel Howery lead Fuggedaboudit!",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/sean-astin-lil-rel-howery-to-star-fuggedaboudit-1236769092"
+      ],
+      "pipeline_candidate": {
+        "title": "Sean Astin, Lil Rel Howery to Star in Adult Puppet Comedy ‘Fuggedaboudit!'(Exclusive)",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/sean-astin-lil-rel-howery-to-star-fuggedaboudit-1236769092/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "Zack Snyder's 300 prequel series is a go at Netflix",
+      "discord_urls": [
+        "https://deadline.com/2026/12/300-prequel-series-zack-snyder-netflix-1237240767"
+      ],
+      "pipeline_candidate": {
+        "title": "Zack Snyder Eyes Production Start For ‘300’ Prequel Series With Netflix",
+        "url": "https://deadline.com/2026/12/300-prequel-series-zack-snyder-netflix-1237240767/",
+        "source": "Deadline",
+        "_score": 1.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "GREENLIT",
+      "discord_text": "Zoë Kravitz to direct The Void Wife",
+      "discord_urls": [
+        "https://deadline.com/2026/12/zoe-kravitz-the-void-wife-1237240938"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "Jessica Rothe sells horror pitch The Woman in the Barn to Blumhouse Atomic",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/jessica-rothe-the-woman-in-the-barn-blumhouse-atomic-fowler-1236769539"
+      ],
+      "pipeline_candidate": {
+        "title": "Jessica Rothe Sells Horror Pitch ‘The Woman in the Barn’ to Blumhouse Atomic (Exclusive)",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/jessica-rothe-the-woman-in-the-barn-blumhouse-atomic-fowler-1236769539/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "Sony wins five-studio bidding war for Tickle Monster",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/tickle-monster-sparks-bidding-war-sony-1236769548"
+      ],
+      "pipeline_candidate": {
+        "title": "No One Has Heard of the Cooper Brothers. Sony Just Bought Their Movie ‘Tickle Monster’ in a 5-Studio Bidding War (Exclusive)",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/tickle-monster-sparks-bidding-war-sony-1236769548/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "Sylvester Stallone to receive Golden Globes' Cecil B. DeMille Award",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/sylvester-stallone-cecil-b-demille-award-golden-globes-1236964511"
+      ],
+      "pipeline_candidate": {
+        "title": "Golden Globes Honoring Sylvester Stallone With Cecil B. DeMille Award During ‘Golden Eve’ Special",
+        "url": "https://deadline.com/2026/12/golden-globes-honor-sylvester-stallone-cecil-b-demille-award-1237241098/",
+        "source": "Deadline",
+        "_score": 1.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "RULES",
+      "discord_text": "YouTube to demonetize AI music and launch a vocal deepfake detection tool",
+      "discord_urls": [
+        "https://variety.com/2026/music/news/youtube-demonetize-ai-music-1236966009"
+      ],
+      "pipeline_candidate": null
+    }
+  ]
+}
