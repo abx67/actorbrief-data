@@ -1,0 +1,429 @@
+{
+  "edition_date": "2026-12-07",
+  "computed_at": "2026-12-08T22:07:51.513854-08:00",
+  "counts": {
+    "pipeline_selected": 10,
+    "discord_published": 15,
+    "matched": 8,
+    "false_positives": 2,
+    "false_negatives": 7,
+    "fn_breakdown": {
+      "in_extended": 0,
+      "dropped_by_selector": 6,
+      "scraper_gap": 1
+    }
+  },
+  "metrics": {
+    "precision": 0.8,
+    "recall": 0.5333,
+    "f1": 0.64,
+    "jaccard": 0.4706
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "David Harbour joins Curry Barker's Anything But Ghosts",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/david-harbour-anything-but-ghosts-curry-barker-1236967984"
+      ],
+      "pipeline": {
+        "title": "David Harbour Joins Curry Barker’s ‘Anything But Ghosts’",
+        "url": "https://variety.com/2026/film/news/david-harbour-anything-but-ghosts-curry-barker-1236967984/",
+        "source": "Variety",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Zac Efron and Michelle Randolph star in Netflix rom-com Winter Games",
+      "discord_urls": [
+        "https://deadline.com/2026/12/zac-efron-landman-michelle-randolph-winter-games-1237241161"
+      ],
+      "pipeline": {
+        "title": "Zac Efron & ‘Landman’s Michelle Randolph To Star In Olympic Rom-Com ‘Winter Games’ For Netflix",
+        "url": "https://deadline.com/2026/12/zac-efron-landman-michelle-randolph-winter-games-1237241161/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Dave Franco, Alison Brie, Jessica Rothe lead Universal horror Resolution",
+      "discord_urls": [
+        "https://deadline.com/2026/12/dave-franco-alison-brie-jessica-rothe-resolution-movie-1237242878"
+      ],
+      "pipeline": {
+        "title": "Dave Franco, Alison Brie & Jessica Rothe To Lead New Year’s Horror Flick ‘Resolution’ For Universal, Blumhouse Atomic; Christopher Landon Helming",
+        "url": "https://deadline.com/2026/12/dave-franco-alison-brie-jessica-rothe-resolution-movie-1237242878/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": true,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Uzo Aduba exec produces, eyes starring in Hulu's Deepwater",
+      "discord_urls": [
+        "https://deadline.com/2026/12/uzo-aduba-deepwater-drama-ep-star-hulu-jenny-lumet-1237241787"
+      ],
+      "pipeline": {
+        "title": "Uzo Aduba To EP & Possibly Star In ‘Deepwater’ Drama In Works At Hulu From Jenny Lumet, Alex Kurtzman NAACP & CBS Studios",
+        "url": "https://deadline.com/2026/12/uzo-aduba-deepwater-drama-ep-star-hulu-jenny-lumet-1237241787/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Amaya Espinal (Love Island USA) makes acting debut in One Last Bad Decision",
+      "discord_urls": [
+        "https://deadline.com/2026/12/love-island-amaya-movie-acting-debut-one-last-bad-decision-1237243265"
+      ],
+      "pipeline": {
+        "title": "‘Love Island USA’ Winner Amaya Espinal Makes Movie Acting Debut In Comedy ‘One Last Bad Decision’",
+        "url": "https://deadline.com/2026/12/love-island-amaya-movie-acting-debut-one-last-bad-decision-1237243265/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": true,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "CBS orders Sheriff Country spinoff Edgewater Medical with Noah Reid and DEA drama Strike Force with Jesse Lee Soffer",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/sheriff-country-spinoff-noah-reid-dea-jesse-lee-soffer-cbs-1236967850"
+      ],
+      "pipeline": {
+        "title": "'Sheriff Country' Spinoff Starring Noah Reid, DEA Drama Starring Jesse\r\n Lee Soffer Ordered at CBS",
+        "url": "https://variety.com/2026/tv/news/sheriff-country-spinoff-noah-reid-dea-jesse-lee-soffer-cbs-1236967850/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 2,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Rich Moore (Zootopia) directs Netflix animated film Eddie and the Beanstalk",
+      "discord_urls": [
+        "https://www.indiewire.com/news/breaking-news/netflix-rich-moore-animated-film-eddie-and-the-beanstalk-1235233835"
+      ],
+      "pipeline": {
+        "title": "Netflix Taps ‘Zootopia’ Director Rich Moore for Animated Film ‘Eddie and the Beanstalk’",
+        "url": "https://www.indiewire.com/news/breaking-news/netflix-rich-moore-animated-film-eddie-and-the-beanstalk-1235233835/",
+        "source": "Gmail (mail.indiewire.com)",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": true,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "AWARDS",
+      "discord_text": "L.A. Film Critics: Possible Love wins Best Picture; Andrew Scott, Jeon Do-yeon, Tao Okamoto, Sophie Okonedo honored",
+      "discord_urls": [
+        "https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081"
+      ],
+      "pipeline": {
+        "title": "L.A. Film Critics Awards 2026 Winners: ‘Possible Love’ Takes Best Picture, Andrew Scott, Jeon Do-yeon, Tao Okamoto and Sophie Okonedo Win Acting Honors",
+        "url": "https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "New ‘Simpsons’ Movie Unveils Title, Teaser Parodying ‘Avengers: Endgame’",
+      "url": "https://deadline.com/2026/12/new-the-simpsons-movie-unveils-trailer-title-1237242975/",
+      "source": "Deadline",
+      "_score": 1.0,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "‘Terrifier’ Actress’ Novel Deepfake Porn Claim Dismissed",
+      "url": "https://www.hollywoodreporter.com/business/business-news/terrifier-actress-novel-deepfake-porn-claim-dismissed-1236771155/",
+      "source": "The Hollywood Reporter",
+      "_score": 1.5,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": true,
+        "business": false,
+        "awards": false,
+        "policy": true,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Viola Davis exits Paramount+ series Ascent",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/viola-davis-exits-paramounts-ascent-1236966602"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "Golden Globe noms: The Odyssey leads film with 9, Beef leads TV with 5; Tom Cruise nominated for Digger",
+      "discord_urls": [
+        "https://variety.com/2026/film/awards/golden-globes-nominations-2027-the-odyssey-beef-1236963529"
+      ],
+      "pipeline_candidate": {
+        "title": "Golden Globes Nominations 2027: 'The Odyssey' Dominates With 9 Nods,\r\n 'Beef' Leads TV With 5",
+        "url": "https://variety.com/2026/film/awards/golden-globes-nominations-2027-the-odyssey-beef-1236963529/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "I See Buildings Fall Like Lightning wins top prize at British Independent Film Awards",
+      "discord_urls": [
+        "https://www.indiewire.com/awards/results/i-see-buildings-fall-like-lightning-wins-bifa-1235233556"
+      ],
+      "pipeline_candidate": {
+        "title": "'I See Buildings Fall Like Lightning' Wins Top Prize at British\r\n Independent Film Awards",
+        "url": "https://www.indiewire.com/awards/results/i-see-buildings-fall-like-lightning-wins-bifa-1235233556/",
+        "source": "Gmail (mail.indiewire.com)",
+        "_score": 2.0,
+        "_llm_score": 4,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "RULES",
+      "discord_text": "Ron Howard, Taylor Sheridan, Sean Astin, Jeremy Renner to testify to Congress on federal film tax credit",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/ron-howard-taylor-sheridan-sean-astin-hollywood-tax-credit-congress-1236967812"
+      ],
+      "pipeline_candidate": {
+        "title": "Ron Howard, Taylor Sheridan, Sean Astin and Jeremy Renner to Testify in\r\n Front of Congress About Hollywood Tax Credit",
+        "url": "https://variety.com/2026/film/news/ron-howard-taylor-sheridan-sean-astin-hollywood-tax-credit-congress-1236967812/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": true,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "RULES",
+      "discord_text": "Trump says he's \"pretty sure\" the federal film & TV tax credit will pass",
+      "discord_urls": [
+        "https://deadline.com/2026/12/trump-federal-film-tax-credit-will-pass-1237243735"
+      ],
+      "pipeline_candidate": {
+        "title": "Trump “Pretty Sure” Federal Film Tax Credit Will Pass Congress, Sooner Or Later",
+        "url": "https://deadline.com/2026/12/trump-federal-film-tax-credit-will-pass-1237243735/",
+        "source": "Deadline",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": true,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "INDUSTRY",
+      "discord_text": "A24 secures $400M investment, tops all studios in Globe noms",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/business/business-news/a24-raises-400-million-investment-you-can-see-everything-xn-1236770591"
+      ],
+      "pipeline_candidate": {
+        "title": "A24 Secures $400 Million Investment As It Tops All Studios in Golden Globe Nominations",
+        "url": "https://www.hollywoodreporter.com/business/business-news/a24-raises-400-million-investment-you-can-see-everything-xn-1236770591/",
+        "source": "The Hollywood Reporter",
+        "_score": 1.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "INDUSTRY",
+      "discord_text": "Skydance and Mediawan strike five-year international scripted deal",
+      "discord_urls": [
+        "https://variety.com/2026/tv/global/skydance-mediawan-five-year-production-deal-seven-markets-1236967101"
+      ],
+      "pipeline_candidate": {
+        "title": "Skydance and Mediawan Strike Five-Year International Scripted Production Deal",
+        "url": "https://variety.com/2026/tv/global/skydance-mediawan-five-year-production-deal-seven-markets-1236967101/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 4,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": true,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}
