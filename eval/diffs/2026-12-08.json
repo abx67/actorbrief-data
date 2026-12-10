@@ -1,0 +1,490 @@
+{
+  "edition_date": "2026-12-08",
+  "computed_at": "2026-12-09T22:07:45.568009-08:00",
+  "counts": {
+    "pipeline_selected": 12,
+    "discord_published": 18,
+    "matched": 8,
+    "false_positives": 4,
+    "false_negatives": 10,
+    "fn_breakdown": {
+      "in_extended": 2,
+      "dropped_by_selector": 4,
+      "scraper_gap": 4
+    }
+  },
+  "metrics": {
+    "precision": 0.6667,
+    "recall": 0.4444,
+    "f1": 0.5333,
+    "jaccard": 0.3636
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Isabel May returns as Sidney Prescott's daughter in Scream 8",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/scream-8-isabel-may-returns-vanessa-joseph-winter-directors-guy-busick-1236969355"
+      ],
+      "pipeline": {
+        "title": "‘Scream 8’: Isabel May to Return as Sidney Prescott’s Daughter, Vanessa and Joseph Winter to Direct (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/scream-8-isabel-may-returns-vanessa-joseph-winter-directors-guy-busick-1236969355/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": true,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Patrick Wilson joins Denzel Washington in Amazon MGM crime thriller",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/patrick-wilson-joins-denzel-washington-in-crime-thriller-1236772179"
+      ],
+      "pipeline": {
+        "title": "Patrick Wilson Joins Denzel Washington in Crime Thriller at Amazon MGM, United Artists (Exclusive)",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/patrick-wilson-joins-denzel-washington-in-crime-thriller-1236772179/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Alden Ehrenreich joins Meryl Streep in Netflix's The Corrections",
+      "discord_urls": [
+        "https://deadline.com/2026/12/alden-ehrenreich-meryl-streep-the-corrections-1237243831"
+      ],
+      "pipeline": {
+        "title": "Alden Ehrenreich Joins Meryl Streep-Led Netflix Comedy ‘The Corrections’",
+        "url": "https://deadline.com/2026/12/alden-ehrenreich-meryl-streep-the-corrections-1237243831/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Coté de Pablo returns as Ziva for NCIS: Origins Season 3",
+      "discord_urls": [
+        "https://deadline.com/2026/12/cote-de-pablo-ziva-ncis-origins-cast-season-3-1237245135"
+      ],
+      "pipeline": {
+        "title": "Coté De Pablo Returning As Ziva To Close Out ‘NCIS: Origins’ Third Season",
+        "url": "https://deadline.com/2026/12/cote-de-pablo-ziva-ncis-origins-cast-season-3-1237245135/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Jordan Peele's next film moves forward at Universal, shooting summer 2027",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/jordan-peele-next-movie-universal-2027-shoot-1236772230"
+      ],
+      "pipeline": {
+        "title": "Jordan Peele’s Next Film Moving Forward at Universal With Planned Summer 2027 Shoot",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/jordan-peele-next-movie-universal-2027-shoot-1236772230/",
+        "source": "The Hollywood Reporter",
+        "_score": 1.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Starz renews Outlander: Blood of My Blood for Season 3",
+      "discord_urls": [
+        "https://deadline.com/2026/12/outlander-blood-of-my-blood-renewed-season-3-starz-1237244168"
+      ],
+      "pipeline": {
+        "title": "Starz Renews Prequel Series ‘Outlander: Blood Of My Blood’ For Season 3",
+        "url": "https://deadline.com/2026/12/outlander-blood-of-my-blood-renewed-season-3-starz-1237244168/",
+        "source": "Deadline",
+        "_score": 1.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Gina Prince-Bythewood and Higher Ground adapt game South of Midnight as TV series",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/south-of-midnight-tv-series-gina-prince-bythewood-obamas-1236968622"
+      ],
+      "pipeline": {
+        "title": "'South of Midnight' Video Game TV Series Adaptation Set From Obamas'\r\n Higher Ground, Gina Prince-Bythewood (EXCLUSIVE)",
+        "url": "https://variety.com/2026/tv/news/south-of-midnight-tv-series-gina-prince-bythewood-obamas-1236968622/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Netflix buys Sofia Franklyn's Daddy Issues, De Luca and Abdy's first deal",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/sofia-franklyn-daddy-issues-netflix-movie-1236968627"
+      ],
+      "pipeline": {
+        "title": "Sofia Franklyn’s ‘Daddy Issues’ to Become Netflix Movie in Michael De Luca and Pam Abdy’s First Deal at Streamer",
+        "url": "https://variety.com/2026/film/news/sofia-franklyn-daddy-issues-netflix-movie-1236968627/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "Netflix Taps ‘Zootopia’ Director Rich Moore for Animated Film ‘Eddie and the Beanstalk’",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbXdzTnBJNFhpWEdWeHpLN3Rqal8tR0dCZ0pFVTlHV3o5ZEQ2S0N3Z0Etb1hNdFdtczREMVJOVTRSRXozMUpFSmJIcVYzcUN3aDRUVC02SG1iTmhyUFhwdE5uR2lQcFpkaXBjNmZLc2twVVNhSzNST2J5clE4VWkwNGllZnJRNEppaVdpcy0wYXQtSVFHbng3UXJ2NDI0WG5ZMkF5SmliOVp0cFVha3B5VGhTYw?oc=5",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": true,
+        "business": true,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "four out of Ron’s six siblings",
+      "url": "https://deadline.com/2025/08/hbos-harry-potter-casts-the-weasley-children-fred-george-1236491867/",
+      "source": "Deadline",
+      "_score": 2.0,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "‘Sheriff Country’ Spinoff ‘Edgewater Medical,’ Crime Drama ‘Strike Force’ Grab CBS Series Pickups",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/sheriff-country-spinoff-dea-drama-strike-force-cbs-1236770958/",
+      "source": "The Hollywood Reporter",
+      "_score": 2.0,
+      "_llm_score": 10,
+      "_breadth": 1,
+      "_signals": {
+        "casting": true,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": true,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Scott Caan Has Looked Forward to Making a Movie Like ‘Cliff Booth’ His Whole Life — but Clarifies Fincher’s AI Claim",
+      "url": "https://www.indiewire.com/features/interviews/scott-caan-making-cliff-booth-fincher-ai-claim-1235234103/",
+      "source": "IndieWire",
+      "_score": 1.0,
+      "_llm_score": 8,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": true,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "in_extended",
+      "discord_section": "CASTING",
+      "discord_text": "Kelvin Harrison Jr. stars in Neon's Basquiat biopic Samo Lives",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/jean-michel-basquiat-biopic-samo-lives-neon-1236772108"
+      ],
+      "pipeline_candidate": {
+        "title": "Jean-Michel Basquiat Biopic ‘Samo Lives’ Lands at Neon",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/jean-michel-basquiat-biopic-samo-lives-neon-1236772108/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Stephanie Hsu joins Universal horror Resolution",
+      "discord_urls": [
+        "https://deadline.com/2026/12/stephanie-hsu-resolution-1237244350"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Belmont Cameli, Dominic Sessa, Tom Francis, D'Pharaoh Woon-A-Tai join David Jonsson in I Am the River",
+      "discord_urls": [
+        "https://deadline.com/2026/12/dominic-sessa-belmont-cameli-i-am-the-river-1237242943"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Sarah Goldberg stars in horror film Contact from Obsession producers",
+      "discord_urls": [
+        "https://deadline.com/2026/12/sarah-goldberg-to-star-contact-obsession-producers-1237243669"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "GREENLIT",
+      "discord_text": "Jordan Downey directs 99 Nights in the Forest for 20th Century",
+      "discord_urls": [
+        "https://deadline.com/2026/12/jordan-downey-directing-99-nights-in-the-forest-1237244176"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "Coyote vs. Acme sets Paramount+ streaming date",
+      "discord_urls": [
+        "https://deadline.com/2026/12/coyote-vs-acme-paramount-date-1237244932"
+      ],
+      "pipeline_candidate": {
+        "title": "‘Coyote Vs. Acme’ Lands Streaming Date On Paramount+ Following Golden Globe Nom",
+        "url": "https://deadline.com/2026/12/coyote-vs-acme-paramount-date-1237244932/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 4,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "PGA documentary nominees include You Can See Everything and Musk",
+      "discord_urls": [
+        "https://variety.com/2026/film/awards/producers-guild-award-documentary-nominees-1236968927"
+      ],
+      "pipeline_candidate": {
+        "title": "‘You Can See Everything’ and ‘Musk’ Among Producers Guild Awards Documentary Nominees",
+        "url": "https://variety.com/2026/film/awards/producers-guild-award-documentary-nominees-1236968927/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "Miley Cyrus earns first Emmy nod as Children's & Family Emmys announce nominations",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/childrens-family-emmys-nominations-miley-cyrus-first-nod-1236968423"
+      ],
+      "pipeline_candidate": {
+        "title": "Miley Cyrus Receives First-Ever Emmy Nod as the 5th Annual Children's &\r\n Family Emmys Announce Nominations",
+        "url": "https://variety.com/2026/tv/news/childrens-family-emmys-nominations-miley-cyrus-first-nod-1236968423/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": true,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "INDUSTRY",
+      "discord_text": "Matt Reeves signs first-look deal with Warner Bros. Pictures",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/matt-reeves-warner-bros-first-look-1236772344"
+      ],
+      "pipeline_candidate": {
+        "title": "‘The Batman’ Filmmaker Matt Reeves Signs Multiyear First-Look Deal With Warner Bros. Pictures (Exclusive)",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/matt-reeves-warner-bros-first-look-1236772344/",
+        "source": "The Hollywood Reporter",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "INDUSTRY",
+      "discord_text": "The Black List 2026 names Hollywood's favorite unproduced scripts",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/the-black-list-2026-guy-fieri-four-loko-netflix-1236968283"
+      ],
+      "pipeline_candidate": {
+        "title": "The Black List 2026: Two Nerds Steal Guy Fieri's Lamborghini, Three\r\n Frat Boys Invent Four Loko, Reed Hastings and Marc Randolph Start Netflix",
+        "url": "https://variety.com/2026/film/news/the-black-list-2026-guy-fieri-four-loko-netflix-1236968283/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 6,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}
