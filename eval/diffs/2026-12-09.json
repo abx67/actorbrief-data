@@ -1,0 +1,463 @@
+{
+  "edition_date": "2026-12-09",
+  "computed_at": "2026-12-10T22:08:06.028942-08:00",
+  "counts": {
+    "pipeline_selected": 12,
+    "discord_published": 15,
+    "matched": 7,
+    "false_positives": 5,
+    "false_negatives": 8,
+    "fn_breakdown": {
+      "in_extended": 0,
+      "dropped_by_selector": 6,
+      "scraper_gap": 2
+    }
+  },
+  "metrics": {
+    "precision": 0.5833,
+    "recall": 0.4667,
+    "f1": 0.5185,
+    "jaccard": 0.35
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Kristen Wiig stars in A24's Netflix comedy series Cover",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/kristen-wiig-netflix-comedy-series-cover-a24-1236969978"
+      ],
+      "pipeline": {
+        "title": "Kristen Wiig to Star in Netflix Comedy Series 'Cover' From A24, Karrie\r\n Crouse (EXCLUSIVE)",
+        "url": "https://variety.com/2026/tv/news/kristen-wiig-netflix-comedy-series-cover-a24-1236969978/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Chris Kleckner leads Fox comedy series Mammoth",
+      "discord_urls": [
+        "https://deadline.com/2026/12/fox-series-mammoth-cast-chris-kleckner-1237244222"
+      ],
+      "pipeline": {
+        "title": "Chris Kleckner Set To Lead Fox Comedy Series ‘Mammoth’",
+        "url": "https://deadline.com/2026/12/fox-series-mammoth-cast-chris-kleckner-1237244222/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Scott Clifton returns as Dillon Quartermaine on General Hospital",
+      "discord_urls": [
+        "https://deadline.com/2026/12/general-hospital-scott-clifton-returns-dillon-quartermaine-1237245120"
+      ],
+      "pipeline": {
+        "title": "‘General Hospital’ Brings Back Scott Clifton To Reprise Role as Dillon Quartermaine",
+        "url": "https://deadline.com/2026/12/general-hospital-scott-clifton-returns-dillon-quartermaine-1237245120/",
+        "source": "Deadline",
+        "_score": 1.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": true,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Tell Me Lies creator Meaghan Oppenheimer lands new Hulu series",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-news/tell-me-lies-meaghan-oppenheimer-new-hulu-series-1236772941"
+      ],
+      "pipeline": {
+        "title": "‘Tell Me Lies’ Creator Meaghan Oppenheimer Lands New Series at Hulu",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/tell-me-lies-meaghan-oppenheimer-new-hulu-series-1236772941/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "MGM+ renews The Westies for Season 2",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-news/the-westies-renewed-season-2-mgm-1236772842"
+      ],
+      "pipeline": {
+        "title": "‘The Westies’ Renewed by MGM+ for Season 2",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/the-westies-renewed-season-2-mgm-1236772842/",
+        "source": "The Hollywood Reporter",
+        "_score": 1.5,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "AWARDS",
+      "discord_text": "Michael wins Best Picture at African American Film Critics Association Awards",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/michael-best-picture-aafca-awards-1236772570"
+      ],
+      "pipeline": {
+        "title": "‘Michael’ Wins Best Picture at African American Film Critics Association Awards",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/michael-best-picture-aafca-awards-1236772570/",
+        "source": "The Hollywood Reporter",
+        "_score": 1.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": true,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "RULES",
+      "discord_text": "Taylor Sheridan drops out of Congress tax credit hearing; cost estimate tops $100B",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/taylor-sheridan-testify-hollywood-tax-credit-1236970655"
+      ],
+      "pipeline": {
+        "title": "Taylor Sheridan Won’t Testify on Hollywood Tax Credit, While Cost Estimate Soars Above $100 Billion",
+        "url": "https://variety.com/2026/film/news/taylor-sheridan-testify-hollywood-tax-credit-1236970655/",
+        "source": "Variety",
+        "_score": 1.5,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": true,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "CBS’ Amy Reisenbach on Surprise ‘Sheriff Country’ Success, What’s Changed Under the New Skydance and a Season 40 Renewal for ‘The Amazing Race’",
+      "url": "https://variety.com/2026/tv/news/cbs-amy-reisenbach-sheriff-country-skydance-amazing-race-1236969668/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "‘Outlander: Blood of My Blood’ Renewed for Season 3 at Starz",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/outlander-blood-of-my-blood-renewed-season-3-starz-1236772151/",
+      "source": "The Hollywood Reporter",
+      "_score": 1.5,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": true,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "When ‘The X-Files’ Scared Up Big Wins at the Globes",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/x-files-wins-golden-globes-flashback-1236766708/",
+      "source": "The Hollywood Reporter",
+      "_score": 2.0,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": true,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "From ‘Betrayal’ to ‘Love Trapped,’ 2026 Was the Year of Nancy Glass Podcasts",
+      "url": "https://www.hollywoodreporter.com/business/business-news/top-2026-true-crime-podcasts-betrayal-love-trapped-nancy-glass-1236769052/",
+      "source": "The Hollywood Reporter",
+      "_score": 1.0,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "BuzzFeed Studios Inks New Microdrama Deal With GammaTime (Exclusive)",
+      "url": "https://www.hollywoodreporter.com/business/business-news/buzzfeed-studios-new-microdrama-deal-gammatime-1236771025/",
+      "source": "The Hollywood Reporter",
+      "_score": 1.0,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": true,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Russell Crowe and Jason Segel star in high-seas comedy Salty Dogs",
+      "discord_urls": [
+        "https://deadline.com/2026/12/russell-crowe-jason-segel-cast-comedy-salty-dogs-1237245385"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Woody Harrelson stars in feature take of French short Death of an Actor",
+      "discord_urls": [
+        "https://deadline.com/2026/12/woody-harrelson-death-of-an-actor-1237245456"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Ebon Moss-Bachrach joins Meryl Streep in Netflix's The Corrections",
+      "discord_urls": [
+        "https://deadline.com/2026/12/ebon-moss-bachrach-meryl-streep-the-corrections-1237245386"
+      ],
+      "pipeline_candidate": {
+        "title": "Ebon Moss-Bachrach Joins ‘The Corrections’ Series at Netflix",
+        "url": "https://variety.com/2026/tv/news/ebon-moss-bachrach-the-corrections-series-netflix-1236970422/",
+        "source": "Variety",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "Melissa McCarthy to receive Golden Globes' Carol Burnett Award",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/melissa-mccarthy-golden-globes-carol-burnett-award-1236969648"
+      ],
+      "pipeline_candidate": {
+        "title": "Golden Globes: Melissa McCarthy to Receive Carol Burnett Award",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/golden-globes-2027-melissa-mccarthy-carol-burnett-award-1236772399/",
+        "source": "The Hollywood Reporter",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "Rebecca Miller gets WGA's Hunter Award for career achievement",
+      "discord_urls": [
+        "https://www.indiewire.com/awards/results/rebecca-miller-hunter-award-2027-wga-awards-1235234835"
+      ],
+      "pipeline_candidate": {
+        "title": "Rebecca Miller to Receive the Hunter Award for Career Achievement at 2027 WGA Awards",
+        "url": "https://www.indiewire.com/awards/results/rebecca-miller-hunter-award-2027-wga-awards-1235234835/",
+        "source": "IndieWire",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "National Film Registry adds The Avengers, Stand by Me, 9 to 5 and more",
+      "discord_urls": [
+        "https://deadline.com/2026/12/national-film-registry-2026-list-1237242775"
+      ],
+      "pipeline_candidate": {
+        "title": "'The Avengers,' '9 to 5' and 'Finding Nemo' Among 25 Movies Added to\r\n National Film Registry for Preservation",
+        "url": "https://variety.com/2026/film/news/national-film-registry-avengers-finding-nemo-1236969039/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 2,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "INDUSTRY",
+      "discord_text": "Sundance 2027 lineup includes films with Melissa McCarthy, Amanda Seyfried, Awkwafina, Daniel Radcliffe",
+      "discord_urls": [
+        "https://deadline.com/2026/12/sundance-2027-lineup-movies-1237245020"
+      ],
+      "pipeline_candidate": {
+        "title": "Sundance Sets Boulder Lineup With Lin-Manuel Miranda, Amanda Seyfried and Daniel Radcliffe",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/sundance-film-festival-lineup-2027-boulder-colorado-1236770390/",
+        "source": "The Hollywood Reporter",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": true,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "INDUSTRY",
+      "discord_text": "Leonardo DiCaprio's Appian Way signs first-look deal with Paramount",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/leonardo-dicaprio-appian-way-paramount-deal-film-tv-1236970123"
+      ],
+      "pipeline_candidate": {
+        "title": "Leonardo DiCaprio's Appian Way Signs Expansive First-Look Film and TV\r\n Deal at Paramount",
+        "url": "https://variety.com/2026/film/news/leonardo-dicaprio-appian-way-paramount-deal-film-tv-1236970123/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}
