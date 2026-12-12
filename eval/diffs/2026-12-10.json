@@ -1,0 +1,446 @@
+{
+  "edition_date": "2026-12-10",
+  "computed_at": "2026-12-11T22:15:07.505151-08:00",
+  "counts": {
+    "pipeline_selected": 10,
+    "discord_published": 17,
+    "matched": 10,
+    "false_positives": 0,
+    "false_negatives": 7,
+    "fn_breakdown": {
+      "in_extended": 0,
+      "dropped_by_selector": 6,
+      "scraper_gap": 1
+    }
+  },
+  "metrics": {
+    "precision": 1.0,
+    "recall": 0.5882,
+    "f1": 0.7407,
+    "jaccard": 0.5882
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Ben Whishaw joins Zendaya in Alex Garland's A24 sci-fi movie",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/ben-whishaw-zendaya-alex-garland-a24-sci-fi-movie-1236774066"
+      ],
+      "pipeline": {
+        "title": "Ben Whishaw Joins Zendaya in Alex Garland’s New Sci-Fi Movie for A24 (Exclusive)",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/ben-whishaw-zendaya-alex-garland-a24-sci-fi-movie-1236774066/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Colin Farrell stars in Prime Video's A24 adaptation We Begin at the End",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066"
+      ],
+      "pipeline": {
+        "title": "Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)",
+        "url": "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Sarah Pidgeon joins Netflix's The Corrections",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/love-story-sarah-pidgeon-the-corrections-series-netflix-1236970738"
+      ],
+      "pipeline": {
+        "title": "'Love Story' Star Sarah Pidgeon Joins 'The Corrections' Series at Netflix",
+        "url": "https://variety.com/2026/tv/news/love-story-sarah-pidgeon-the-corrections-series-netflix-1236970738/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Ryan Paevey signs multipicture deal with Great American Media",
+      "discord_urls": [
+        "https://deadline.com/2026/12/ryan-peavey-great-american-media-deal-1237246211"
+      ],
+      "pipeline": {
+        "title": "Ryan Paevey Signs Multiyear, Multipicture Deal With Great American Media",
+        "url": "https://deadline.com/2026/12/ryan-peavey-great-american-media-deal-1237246211/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Sony dates Sydney Sweeney's Hollow for 2028",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/hollow-sydney-sweeney-belmont-cameli-galitzine-release-sony-1236774329"
+      ],
+      "pipeline": {
+        "title": "Sydney Sweeney, Belmont Cameli’s ‘Hollow’ Lands 2028 Release From Sony",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/hollow-sydney-sweeney-belmont-cameli-galitzine-release-sony-1236774329/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Netflix renews Black Doves for Season 3",
+      "discord_urls": [
+        "https://variety.com/2026/tv/global/black-doves-renewed-season-3-at-netflix-1236970094"
+      ],
+      "pipeline": {
+        "title": "‘Black Doves’ Renewed for Season 3 at Netflix",
+        "url": "https://variety.com/2026/tv/global/black-doves-renewed-season-3-at-netflix-1236970094/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Fallout Season 3 returns summer 2027",
+      "discord_urls": [
+        "https://deadline.com/2026/12/fallout-season-3-sneak-peek-summer-2027-return-1237247622"
+      ],
+      "pipeline": {
+        "title": "‘Fallout’ Shares Season 3 Sneak Peek, Announces Summer 2027 Return — Game Awards",
+        "url": "https://deadline.com/2026/12/fallout-season-3-sneak-peek-summer-2027-return-1237247622/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Amazon's Secret Level sets Season 2 episodes",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411"
+      ],
+      "pipeline": {
+        "title": "Amazon’s ‘Secret Level’ Video Game Anthology Sets Season 2 Episodes: ‘Slay the Spire,’ ‘Halo,’ ‘Warcraft,’ ‘Pong’ and More Adaptations",
+        "url": "https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411/",
+        "source": "Variety",
+        "_score": 1.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "TriStar buys JT Mollner spec Green Eyes, Glen Powell producing",
+      "discord_urls": [
+        "https://deadline.com/2026/12/glen-powell-producing-green-eyes-jt-mollner-1237246942"
+      ],
+      "pipeline": {
+        "title": "Sony Reuniting With JT Mollner As TriStar Pictures Snaps Up Spec ‘Green Eyes’; Glen Powell Producing",
+        "url": "https://deadline.com/2026/12/glen-powell-producing-green-eyes-jt-mollner-1237246942/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "RULES",
+      "discord_text": "California awards TV tax credits to Stuart Fails to Save the Universe, The Five Star Weekend, more",
+      "discord_urls": [
+        "https://deadline.com/2026/12/five-star-weekend-bad-monkey-california-tax-credits-1237246313"
+      ],
+      "pipeline": {
+        "title": "‘Stuart Fails To Save The Universe,’ ‘Five Star Weekend’ & Others Land California TV Tax Credits",
+        "url": "https://deadline.com/2026/12/five-star-weekend-bad-monkey-california-tax-credits-1237246313/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [],
+  "false_negatives": [
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Lady Gaga joins The Witcher 4, out 2028",
+      "discord_urls": [
+        "https://variety.com/2026/gaming/news/lady-gaga-the-witcher-4-2028-release-date-1236971421"
+      ],
+      "pipeline_candidate": {
+        "title": "Lady Gaga Joins ‘The Witcher 4’ as Game Sets 2028 Release",
+        "url": "https://variety.com/2026/gaming/news/lady-gaga-the-witcher-4-2028-release-date-1236971421/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 5,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Rosalind Chao, Zoë Chao, Manny Jacinto star in Pete Ohs' Certain, Vermont",
+      "discord_urls": [
+        "https://deadline.com/2026/12/rosalind-chao-zoe-chao-manny-jacinto-wrap-certain-vermont-1237246609"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "Heated Rivalry Christmas movie with Robbie G.K., François Arnaud starts production",
+      "discord_urls": [
+        "https://deadline.com/2026/12/heated-rivalry-christmas-movie-robbie-gk-francois-arnaud-1237246570"
+      ],
+      "pipeline_candidate": {
+        "title": "‘Heated Rivalry’ Movie About Kip and Scott Set for 2027 Theatrical Release",
+        "url": "https://variety.com/2026/tv/news/heated-rivalry-movie-kip-scott-set-2027-theatrical-release-1236971344/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "Vought Rising's Paul Grellong develops Ghost Army at Netflix",
+      "discord_urls": [
+        "https://deadline.com/2026/12/vought-rising-paul-grellong-sony-tv-deal-ghost-army-1237245031"
+      ],
+      "pipeline_candidate": {
+        "title": "Paul Grellong Inks Sony TV Overall Deal, Preps ‘Ghost Army’ Series For Netflix",
+        "url": "https://deadline.com/2026/12/vought-rising-paul-grellong-sony-tv-deal-ghost-army-1237245031/",
+        "source": "Deadline",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "Manni L. Perez wins Best Performance for GTA VI at the Game Awards",
+      "discord_urls": [
+        "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937"
+      ],
+      "pipeline_candidate": {
+        "title": "The Game Awards 2026 Winners: ‘GTA 6’ Dominates With 10 Wins (Full List)",
+        "url": "https://variety.com/2026/gaming/awards/game-awards-2026-winners-list-1236968937/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "RULES",
+      "discord_text": "Ron Howard, Jeremy Renner, Sean Astin argue for federal tax credit at House hearing",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/ron-howard-jeremy-renner-sean-astin-hollywood-tax-credit-1236971341"
+      ],
+      "pipeline_candidate": {
+        "title": "Ron Howard, Jeremy Renner and Sean Astin Argue for Hollywood Tax Credit\r\n at House Committee",
+        "url": "https://variety.com/2026/film/news/ron-howard-jeremy-renner-sean-astin-hollywood-tax-credit-1236971341/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": true,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "INDUSTRY",
+      "discord_text": "James Cameron signs Skydance deal, will direct two tentpoles",
+      "discord_urls": [
+        "https://deadline.com/2026/12/james-cameron-skydance-deal-1237246896"
+      ],
+      "pipeline_candidate": {
+        "title": "film and TV deal at Skydance",
+        "url": "https://deadline.com/2026/12/james-cameron-skydance-deal-1237246896/",
+        "source": "Deadline",
+        "_score": 1.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}
