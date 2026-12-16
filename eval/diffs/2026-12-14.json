@@ -1,0 +1,269 @@
+{
+  "edition_date": "2026-12-14",
+  "computed_at": "2026-12-15T22:05:29.699564-08:00",
+  "counts": {
+    "pipeline_selected": 0,
+    "discord_published": 11,
+    "matched": 0,
+    "false_positives": 0,
+    "false_negatives": 11,
+    "fn_breakdown": {
+      "in_extended": 0,
+      "dropped_by_selector": 9,
+      "scraper_gap": 2
+    }
+  },
+  "metrics": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "jaccard": 0.0
+  },
+  "matched": [],
+  "false_positives": [],
+  "false_negatives": [
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Cate Blanchett, Penélope Cruz, Fernanda Torres in talks for Todd Haynes' The Maids",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/cate-blanchett-penelope-cruz-fernanda-torres-the-maids-1236949766"
+      ],
+      "pipeline_candidate": {
+        "title": "Cate Blanchett, Penélope Cruz and Fernanda Torres in Talks to Star in Todd Haynes’ ‘The Maids’ Adaptation (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/cate-blanchett-penelope-cruz-fernanda-torres-the-maids-1236949766/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Inde Navarrette stars in Paul Feig's Pretend at Lionsgate",
+      "discord_urls": [
+        "https://deadline.com/2026/12/inde-navarrette-paul-feig-pretend-christina-hodson-adapting-1237248993"
+      ],
+      "pipeline_candidate": {
+        "title": "Inde Navarrette to Star in ‘Pretend’ Film Adaptation For Paul Feig, Lionsgate",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/inde-navarrette-paul-feig-lionsgate-pretend-film-1236776036/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Nikolaj Coster-Waldau, Maria Bakalova, Theo Rossi, Simon Rex star in thriller Body Man",
+      "discord_urls": [
+        "https://deadline.com/2026/12/nikolaj-coster-waldau-theo-rossi-cast-in-body-man-1237249487"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Willa Fitzgerald joins horror film Occupant",
+      "discord_urls": [
+        "https://deadline.com/2026/12/willa-fitzgerald-river-director-josh-giulianos-occupant-1237248996"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "Gore Verbinski directs new The Saint at Paramount",
+      "discord_urls": [
+        "https://deadline.com/2026/12/gore-verbinski-the-saint-paramount-1237249763"
+      ],
+      "pipeline_candidate": {
+        "title": "Gore Verbinski Set To Direct New Take On ‘The Saint’ For Paramount",
+        "url": "https://deadline.com/2026/12/gore-verbinski-the-saint-paramount-1237249763/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "Idris Elba's thriller Bola sets February Apple release",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213"
+      ],
+      "pipeline_candidate": {
+        "title": "Idris Elba’s Psychological Thriller ‘Bola,’ Co-Starring Wunmi Mosaku and Charlie Cox, Set for February Release from Apple Original Films (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/idris-elba-bola-wunmi-mosaku-charlie-cox-apple-release-date-1236974213/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "Peacock renews Crystal Lake for Season 2",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/crystal-lake-renewed-season-2-peacock-1236974352"
+      ],
+      "pipeline_candidate": {
+        "title": "'Crystal Lake' Renewed for Season 2 at Peacock",
+        "url": "https://variety.com/2026/tv/news/crystal-lake-renewed-season-2-peacock-1236974352/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "AMC ends Walking Dead: Dead City, Negan spinoff in works",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/walking-dead-dead-city-canceled-amc-negan-spinoff-1236974110"
+      ],
+      "pipeline_candidate": {
+        "title": "'Walking Dead: Dead City' Will Not Return for Season 4 at AMC, Negan\r\n Spinoff in the Works",
+        "url": "https://variety.com/2026/tv/news/walking-dead-dead-city-canceled-amc-negan-spinoff-1236974110/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "Wild Horse Nine, Cliff Booth, Obsession among scripts ineligible for WGA Awards",
+      "discord_urls": [
+        "https://deadline.com/2026/12/wga-ineligible-screenplays-wild-horse-nine-i-play-rocky-1237249835"
+      ],
+      "pipeline_candidate": {
+        "title": "‘Wild Horse Nine’, ‘I Play Rocky’, ‘Obsession’, ‘Elsinore’, Tarantino’s ‘Cliff Booth’ Among Screenplays Ineligible For WGA Awards",
+        "url": "https://deadline.com/2026/12/wga-ineligible-screenplays-wild-horse-nine-i-play-rocky-1237249835/",
+        "source": "Deadline",
+        "_score": 1.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "INDUSTRY",
+      "discord_text": "Star Trek boss Alex Kurtzman exits CBS Studios",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/star-trek-alex-kurtzman-exit-cbs-studios-deal-end-2026-1236974074"
+      ],
+      "pipeline_candidate": {
+        "title": "'Star Trek' Boss Alex Kurtzman to Exit CBS Studios Overall Deal at End of 2026",
+        "url": "https://variety.com/2026/tv/news/star-trek-alex-kurtzman-exit-cbs-studios-deal-end-2026-1236974074/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "INDUSTRY",
+      "discord_text": "Warner Bros. takes The Pitt lawsuit to California Supreme Court",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/warner-bros-california-supreme-court-overturn-pitt-1236974571"
+      ],
+      "pipeline_candidate": {
+        "title": "Warner Bros. Urges California Supreme Court to Overturn 'Pitt' Decision",
+        "url": "https://variety.com/2026/tv/news/warner-bros-california-supreme-court-overturn-pitt-1236974571/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}
