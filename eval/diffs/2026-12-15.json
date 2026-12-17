@@ -1,0 +1,422 @@
+{
+  "edition_date": "2026-12-15",
+  "computed_at": "2026-12-16T22:05:04.482800-08:00",
+  "counts": {
+    "pipeline_selected": 12,
+    "discord_published": 14,
+    "matched": 7,
+    "false_positives": 5,
+    "false_negatives": 7,
+    "fn_breakdown": {
+      "in_extended": 3,
+      "dropped_by_selector": 1,
+      "scraper_gap": 3
+    }
+  },
+  "metrics": {
+    "precision": 0.5833,
+    "recall": 0.5,
+    "f1": 0.5384,
+    "jaccard": 0.3684
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Shawn Hatosy joins Elisabeth Moss in Peacock's The Break-In",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/the-pitt-shawn-hatosy-elisabeth-moss-the-break-in-peacock-1236975603"
+      ],
+      "pipeline": {
+        "title": "'The Pitt' Star Shawn Hatosy Joins Elisabeth Moss in 'The Break-In'\r\n Limited Series at Peacock",
+        "url": "https://variety.com/2026/tv/news/the-pitt-shawn-hatosy-elisabeth-moss-the-break-in-peacock-1236975603/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Jillian Bell, Keegan-Michael Key, Jason Sudeikis, Alison Brie co-star in Charlie Day's It's Only a Love Story",
+      "discord_urls": [
+        "https://deadline.com/2026/12/charlie-day-new-movie-its-only-a-love-story-1237250809"
+      ],
+      "pipeline": {
+        "title": "Charlie Day Wraps On New Directorial Feature ‘It’s Only A Love Story’; Jillian Bell, Keegan-Michael Key, Jason Sudeikis & Alison Brie Among His Co-Stars",
+        "url": "https://deadline.com/2026/12/charlie-day-new-movie-its-only-a-love-story-1237250809/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Alixandra Fuchs and Robert Buckley join Spaceship Earth pilot",
+      "discord_urls": [
+        "https://deadline.com/2026/12/spaceship-earth-pilot-cast-alixandra-fuchs-robert-buckley-1237251094"
+      ],
+      "pipeline": {
+        "title": "‘Spaceship Earth’ Pilot Casts Alixandra Fuchs & Robert Buckley",
+        "url": "https://deadline.com/2026/12/spaceship-earth-pilot-cast-alixandra-fuchs-robert-buckley-1237251094/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Robert Bailey Jr., Jayson Warner Smith, Terrence Mann recur in Stillwater",
+      "discord_urls": [
+        "https://deadline.com/2026/12/stillwater-cast-recurring-roles-1237250946"
+      ],
+      "pipeline": {
+        "title": "‘Stillwater’ Casts Robert Bailey Jr., Jayson Warner Smith & Terrence Mann In Recurring Roles",
+        "url": "https://deadline.com/2026/12/stillwater-cast-recurring-roles-1237250946/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Tim Baltz sets comedy series Layover with Luke Wilson, Tom Segura",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/tim-baltz-comedy-series-layover-luke-wilson-tom-segura-1236976037"
+      ],
+      "pipeline": {
+        "title": "Tim Baltz Sets Comedy Series ‘Layover’ With Luke Wilson, Tom Segura",
+        "url": "https://variety.com/2026/tv/news/tim-baltz-comedy-series-layover-luke-wilson-tom-segura-1236976037/",
+        "source": "Variety",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Starz renews S.W.A.T. Exiles for Season 2",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/swat-exiles-renewed-season-2-starz-1236974611"
+      ],
+      "pipeline": {
+        "title": "‘S.W.A.T. Exiles’ Renewed for Season 2 at Starz After Solid Premiere",
+        "url": "https://variety.com/2026/tv/news/swat-exiles-renewed-season-2-starz-1236974611/",
+        "source": "Variety",
+        "_score": 1.5,
+        "_llm_score": 10,
+        "_breadth": 2,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "RULES",
+      "discord_text": "SAG-AFTRA members ratify Netflix contracts with higher residuals",
+      "discord_urls": [
+        "https://www.thewrap.com/industry-news/labor-unions/sag-aftra-members-ratify-2026-netflix-agreements-for-increased-residuals"
+      ],
+      "pipeline": {
+        "title": "SAG-AFTRA Members Ratify 2026 Netflix Agreements for Increased Residuals",
+        "url": "https://www.thewrap.com/industry-news/labor-unions/sag-aftra-members-ratify-2026-netflix-agreements-for-increased-residuals/",
+        "source": "The Wrap",
+        "_score": 1.5,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": true,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "‘Avengers: Doomsday’ Star Robert Downey Jr. Issues ‘Dunesday’ Warning to Timothée Chalamet: ‘Your Days Are Numbered’",
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-robert-downey-jr-dune-timothee-chalamet-1236976347/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": 8,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "'Crystal Lake' Renewed for Season 2 at Peacock",
+      "url": "https://variety.com/2026/tv/news/crystal-lake-renewed-season-2-peacock-1236974352/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": true,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "'Walking Dead: Dead City' Will Not Return for Season 4 at AMC, Negan\r\n Spinoff in the Works",
+      "url": "https://variety.com/2026/tv/news/walking-dead-dead-city-canceled-amc-negan-spinoff-1236974110/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "‘Expeditionary Force: The Animated Series’ in Production From Intelligent Animation (EXCLUSIVE)",
+      "url": "https://variety.com/2026/tv/news/expeditionary-force-the-animated-series-1236975936/",
+      "source": "Variety",
+      "_score": 1.0,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Al Pacino, Samuel L. Jackson and Kathryn Hahn Among Presenters for Golden Globes Special Honoring Melissa McCarthy and Sylvester Stallone",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/golden-globes-special-melissa-mccarthy-sylvester-stallone-1236776383/",
+      "source": "The Hollywood Reporter",
+      "_score": 2.0,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Tom Burke and Jefferson Hall join Zendaya in Alex Garland's A24 film",
+      "discord_urls": [
+        "https://deadline.com/2026/12/tom-burke-jefferson-hall-zendaya-alex-garland-a24-1237249935"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Ólafur Darri Ólafsson stars in video game satire Halo'd",
+      "discord_urls": [
+        "https://deadline.com/2026/12/olafur-darri-olafsson-cast-halod-video-game-origin-story-1237249460"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "William Franklyn-Miller, Jacqueline Bisset, Mena Suvari, Javon Walton star in Conversion",
+      "discord_urls": [
+        "https://deadline.com/2026/12/william-franklyn-miller-cast-conversion-javon-walton-1237250554"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "GREENLIT",
+      "discord_text": "Tom Holland's Fred Astaire biopic pushes production start",
+      "discord_urls": [
+        "https://deadline.com/2026/12/fred-astaire-biopic-tom-holland-sony-production-delay-1237251403"
+      ],
+      "pipeline_candidate": {
+        "title": "Sony’s Fred Astaire Biopic Starring Tom Holland Pushes Production Start",
+        "url": "https://deadline.com/2026/12/fred-astaire-biopic-tom-holland-sony-production-delay-1237251403/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "GREENLIT",
+      "discord_text": "Game adaptation Lost Records: Bloom & Rage series in works at WBTV",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/lost-records-bloom-rage-tv-series-lee-toland-krieger-wbtv-1236975166"
+      ],
+      "pipeline_candidate": {
+        "title": "‘Lost Records: Bloom & Rage’ TV Series in the Works at Warner Bros. From Lee Toland Krieger, Story Kitchen (EXCLUSIVE)",
+        "url": "https://variety.com/2026/tv/news/lost-records-bloom-rage-tv-series-lee-toland-krieger-wbtv-1236975166/",
+        "source": "Variety",
+        "_score": 1.5,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "Oscar shortlists revealed in 12 categories; The Odyssey, La Bola Negra lead",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/oscars-shortlists-2027-full-list-1236975202"
+      ],
+      "pipeline_candidate": {
+        "title": "Oscar Shortlists: ‘The Odyssey’ Leads With Seven Mentions as Taylor Swift Advances and ‘Avengers: Doomsday’ Misses (Full List)",
+        "url": "https://variety.com/2026/film/news/oscars-shortlists-2027-full-list-1236975202/",
+        "source": "Variety",
+        "_score": 1.0,
+        "_llm_score": 1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": true,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "INDUSTRY",
+      "discord_text": "AI-generated faith film Mr. Unknown lands theatrical distribution",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/mr-unknown-ai-realized-faith-based-tga-productions-release-1236776842"
+      ],
+      "pipeline_candidate": {
+        "title": "AI-Realized Faith-Based Film Heading to Theaters in Industry First as ‘Mr. Unknown’ Lands Distribution (Exclusive)",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/mr-unknown-ai-realized-faith-based-tga-productions-release-1236776842/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}
