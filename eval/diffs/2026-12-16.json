@@ -1,0 +1,495 @@
+{
+  "edition_date": "2026-12-16",
+  "computed_at": "2026-12-17T22:05:49.571240-08:00",
+  "counts": {
+    "pipeline_selected": 12,
+    "discord_published": 15,
+    "matched": 5,
+    "false_positives": 7,
+    "false_negatives": 10,
+    "fn_breakdown": {
+      "in_extended": 3,
+      "dropped_by_selector": 5,
+      "scraper_gap": 2
+    }
+  },
+  "metrics": {
+    "precision": 0.4167,
+    "recall": 0.3333,
+    "f1": 0.3704,
+    "jaccard": 0.2273
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Felicity Jones joins Chris Pratt in Paramount's The Traveler",
+      "discord_urls": [
+        "https://deadline.com/2026/12/felicity-jones-chris-pratt-the-traveler-1237251279"
+      ],
+      "pipeline": {
+        "title": "Felicity Jones Joins Chris Pratt In ‘The Traveler’ Adaptation At Paramount",
+        "url": "https://deadline.com/2026/12/felicity-jones-chris-pratt-the-traveler-1237251279/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Joseph Fiennes, Danny Dyer, Summer H. Howell join Ridley Scott's Treasure Island",
+      "discord_urls": [
+        "https://deadline.com/2026/12/summer-h-howell-joseph-fiennes-join-treasure-island-movie-sony-1237251196"
+      ],
+      "pipeline": {
+        "title": "Joseph Fiennes, Danny Dyer & Summer H. Howell Join Ridley Scott’s ‘Treasure Island’",
+        "url": "https://deadline.com/2026/12/summer-h-howell-joseph-fiennes-join-treasure-island-movie-sony-1237251196/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Miranda Cosgrove joins Charlie and Martin Sheen in AMC sitcom Happy Jack",
+      "discord_urls": [
+        "https://deadline.com/2026/12/miranda-cosgrove-joins-happy-jack-amc-1237251385"
+      ],
+      "pipeline": {
+        "title": "Miranda Cosgrove Joins Charlie & Martin Sheen In AMC Sitcom ‘Happy Jack’",
+        "url": "https://deadline.com/2026/12/miranda-cosgrove-joins-happy-jack-amc-1237251385/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Netflix orders series of Ana Huang's Twisted Love",
+      "discord_urls": [
+        "https://deadline.com/2026/12/twisted-love-ana-huang-series-adaptation-netflix-tv-1237251541"
+      ],
+      "pipeline": {
+        "title": "Netflix Greenlights Series Adaptation Of Ana Huang’s ‘Twisted Love’ Books",
+        "url": "https://deadline.com/2026/12/twisted-love-ana-huang-series-adaptation-netflix-tv-1237251541/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Cobra Kai creators adapt Grady Hendrix's BadAsstronauts, Josh Heald directing",
+      "discord_urls": [
+        "https://deadline.com/2026/12/cobra-kai-creators-badasstronauts-grady-hendrix-paramount-1237252593"
+      ],
+      "pipeline": {
+        "title": "‘Cobra Kai’ Creators To Adapt Grady Hendrix Novella ‘BadAsstronauts’, Josh Heald To Also Direct",
+        "url": "https://deadline.com/2026/12/cobra-kai-creators-badasstronauts-grady-hendrix-paramount-1237252593/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "Jimmy Kimmel Renewed on ABC Through 2028, But Summer Hosts Cut",
+      "url": "https://variety.com/2026/tv/news/jimmy-kimmel-renewed-disney-abc-2028-summer-hosts-1236977112/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": 8,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "greenlit by Lionsgate",
+      "url": "https://deadline.com/2026/01/the-housemaid-sequel-sydney-sweeney-returning-in-works-1236665270/",
+      "source": "Deadline",
+      "_score": 1.5,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Michael McKean Cast In Fox Series ‘Katie Greaves’",
+      "url": "https://deadline.com/2026/12/michael-mckean-cast-fox-series-katie-greaves-1237252647/",
+      "source": "Deadline",
+      "_score": 2.0,
+      "_llm_score": 10,
+      "_breadth": 1,
+      "_signals": {
+        "casting": true,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Disney+’s ‘Afterlife With Archie’ Casts 12 Recurring Guest Stars",
+      "url": "https://deadline.com/2026/12/afterlife-with-archie-cast-recurring-guest-stars-1237252179/",
+      "source": "Deadline",
+      "_score": 2.0,
+      "_llm_score": 10,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": true,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Judith Light Joins ‘The Retrievals’ Series at Netflix (EXCLUSIVE)",
+      "url": "https://variety.com/2026/tv/news/judith-light-the-retrievals-series-netflix-1236976730/",
+      "source": "Variety",
+      "_score": 2.0,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": true,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Denzel Washington Thriller From Christopher McQuarrie Adds 3 to Cast at Amazon MGM (Exclusive)",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/denzel-washington-christopher-mcquarrie-casting-amazon-mgm-1236778025/",
+      "source": "The Hollywood Reporter",
+      "_score": 2.0,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": true,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "‘SWAT Exiles’ Season 2 a Go at Starz",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/swat-exiles-season-2-starz-1236777206/",
+      "source": "The Hollywood Reporter",
+      "_score": 2.0,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": true,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Sebastian Stan and director Craig Gillespie tackle a Volodymyr Zelenskyy movie",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/sebastian-stan-volodymyr-zelenskyy-movie-1236777875"
+      ],
+      "pipeline_candidate": {
+        "title": "Sebastian Stan, Craig Gillespie Tackling Volodymyr Zelenskyy Movie (Exclusive)",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/sebastian-stan-volodymyr-zelenskyy-movie-1236777875/",
+        "source": "The Hollywood Reporter",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "CASTING",
+      "discord_text": "Himesh Patel and Adria Arjona to star in Aneesh Chaganty's Citizen, John Cho in talks",
+      "discord_urls": [
+        "https://deadline.com/2026/12/citizen-himesh-patel-adria-arjona-john-cho-proximity-media-1237251234"
+      ],
+      "pipeline_candidate": {
+        "title": "Focus Features Boards Aneesh Chaganty’s ‘Citizen’ Heist Film",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/focus-features-aneesh-chaganty-citizen-film-1236778566/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Josh Hartnett joins Black Bear thriller Seeker",
+      "discord_urls": [
+        "https://deadline.com/2026/12/josh-hartnett-joins-seeker-thriller-black-bear-1237251293"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Adam Scott voices a droid in Star Wars: Starfighter",
+      "discord_urls": [
+        "https://deadline.com/2026/12/star-wars-starfighter-adam-scott-cast-1237252473"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "GREENLIT",
+      "discord_text": "Apple TV renews Stick for Season 3",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/stick-renewed-season-3-apple-tv-season-2-finale-1236975817"
+      ],
+      "pipeline_candidate": {
+        "title": "‘Stick’ Renewed by Apple TV for Season 3",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1236777560/",
+        "source": "The Hollywood Reporter",
+        "_score": 1.5,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "GREENLIT",
+      "discord_text": "Black List script The Spare lands at Amazon MGM, Jamie Babbit directing",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/black-list-script-the-spare-lands-at-amazon-mgm-1236778770"
+      ],
+      "pipeline_candidate": {
+        "title": "Black List Fairy Tale Script ‘The Spare’ Lands at Amazon MGM with Jamie Babbit to Direct (Exclusive)",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/black-list-script-the-spare-lands-at-amazon-mgm-1236778770/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "Artios (casting) Award nominations include Wild Horse Nine, The Debut, Club Kid",
+      "discord_urls": [
+        "https://www.indiewire.com/awards/results/2027-artios-awards-nominations-casting-1235236840"
+      ],
+      "pipeline_candidate": {
+        "title": "2027 Casting Awards Reveal Nominations for ‘Wild Horse Nine,’ ‘The Debut,’ ‘Club Kid’",
+        "url": "https://www.indiewire.com/awards/results/2027-artios-awards-nominations-casting-1235236840/",
+        "source": "IndieWire",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "Jeon Do-yeon to receive Palm Springs' Desert Palm Achievement Award",
+      "discord_urls": [
+        "https://variety.com/2026/film/awards/jeon-do-yeon-desert-palm-actress-award-possible-love-1236976960"
+      ],
+      "pipeline_candidate": {
+        "title": "‘Possible Love’ Star Jeon Do-yeon to Receive Desert Palm Achievement Award at Palm Springs Film Awards (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/jeon-do-yeon-desert-palm-actress-award-possible-love-1236976960/",
+        "source": "Variety",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "La Bola Negra among leaders of the SCL Awards (film music) nominations",
+      "discord_urls": [
+        "https://www.indiewire.com/awards/results/the-odyssey-la-bola-negra-scl-awards-nominations-1235236875"
+      ],
+      "pipeline_candidate": {
+        "title": "‘La Bola Negra’ and ‘The Debut’ Lead 2027 SCL Awards Nominations",
+        "url": "https://www.indiewire.com/awards/results/the-odyssey-la-bola-negra-scl-awards-nominations-1235236875/",
+        "source": "IndieWire",
+        "_score": 2.0,
+        "_llm_score": 1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "INDUSTRY",
+      "discord_text": "Michael Crichton's estate sues Warner Bros. over ER profits",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/crichton-estate-er-profits-lawsuit-1236977164"
+      ],
+      "pipeline_candidate": {
+        "title": "Crichton Estate Sues for Millions in 'ER' Profits, Widening Battle With\r\n Warner Bros.",
+        "url": "https://variety.com/2026/tv/news/crichton-estate-er-profits-lawsuit-1236977164/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 2,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}
