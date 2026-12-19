@@ -1,0 +1,548 @@
+{
+  "edition_date": "2026-12-17",
+  "computed_at": "2026-12-18T22:03:57.251972-08:00",
+  "counts": {
+    "pipeline_selected": 12,
+    "discord_published": 21,
+    "matched": 12,
+    "false_positives": 0,
+    "false_negatives": 9,
+    "fn_breakdown": {
+      "in_extended": 4,
+      "dropped_by_selector": 4,
+      "scraper_gap": 1
+    }
+  },
+  "metrics": {
+    "precision": 1.0,
+    "recall": 0.5714,
+    "f1": 0.7272,
+    "jaccard": 0.5714
+  },
+  "matched": [
+    {
+      "match_type": "fuzzy_title",
+      "match_score": 0.85,
+      "discord_section": "CASTING",
+      "discord_text": "Matthew McConaughey and Rosamund Pike star in Netflix rom-com Affairs of State",
+      "discord_urls": [
+        "https://deadline.com/2026/12/matthew-mcconaughey-rosamund-pike-affairs-of-state-1237252944"
+      ],
+      "pipeline": {
+        "title": "Matthew McConaughey Returns to Romantic Comedies as Star of Netflix’s ‘Affairs of State’",
+        "url": "https://variety.com/2026/film/news/matthew-mcconaughey-netflix-romcom-affairs-of-state-1236977522/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "fuzzy_title",
+      "match_score": 0.85,
+      "discord_section": "CASTING",
+      "discord_text": "Carrie Coon joins Netflix's The Corrections",
+      "discord_urls": [
+        "https://deadline.com/2026/12/carrie-coon-cast-the-corrections-netflix-1237252657"
+      ],
+      "pipeline": {
+        "title": "'Gilded Age' Star Carrie Coon Joins 'The Corrections' Series at Netflix",
+        "url": "https://variety.com/2026/tv/news/gilded-age-carrie-coon-the-corrections-series-netflix-1236977894/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "fuzzy_title",
+      "match_score": 0.85,
+      "discord_section": "CASTING",
+      "discord_text": "Dylan O'Brien reunites with Sam Raimi for horror remake Magic",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/dylan-obrien-to-reunite-with-sam-raimi-magic-1236779395"
+      ],
+      "pipeline": {
+        "title": "Dylan O’Brien Reteaming With ‘Send Help’ Helmer Sam Raimi On His ‘Magic’ Reimagining For Lionsgate",
+        "url": "https://deadline.com/2026/12/dylan-obrien-to-star-magic-sam-raimi-lionsgate-1237253247/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Owen Cooper leads Ridley Scott's Treasure Island with Hugh Jackman, Hugh Grant",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/owen-cooper-ridley-scott-treasure-island-hugh-jackman-film-1236779137"
+      ],
+      "pipeline": {
+        "title": "Owen Cooper Confirmed as Lead in Ridley Scott’s ‘Treasure Island’ Movie With Hugh Jackman, Hugh Grant",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/owen-cooper-ridley-scott-treasure-island-hugh-jackman-film-1236779137/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Léa Seydoux joins Hulu limited series Heatwave",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/lea-seydoux-heatwave-hulu-1236978305"
+      ],
+      "pipeline": {
+        "title": "Léa Seydoux Cast in ‘Heatwave’ Limited Series at Hulu",
+        "url": "https://variety.com/2026/tv/news/lea-seydoux-heatwave-hulu-1236978305/",
+        "source": "Variety",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Ben Platt, Cynthia Nixon, Joel McHale guest on Elsbeth Season 4",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/elsbeth-ben-platt-cynthia-nixon-joel-mchale-season-4-1236978089"
+      ],
+      "pipeline": {
+        "title": "‘Elsbeth’ Casts Ben Platt, Cynthia Nixon and Joel McHale as Season 4 Guest Stars (EXCLUSIVE)",
+        "url": "https://variety.com/2026/tv/news/elsbeth-ben-platt-cynthia-nixon-joel-mchale-season-4-1236978089/",
+        "source": "Variety",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "David McKenna joins A24 horror No One Is Coming",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/david-mckenna-a24-horror-movie-no-one-is-coming-1236977460"
+      ],
+      "pipeline": {
+        "title": "David McKenna Joins A24 Horror Movie ‘No One Is Coming’ (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/david-mckenna-a24-horror-movie-no-one-is-coming-1236977460/",
+        "source": "Variety",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Six young actors cast in Prime Video's Rally",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-news/prime-video-rally-casts-six-actors-julie-plec-tennis-1236779541"
+      ],
+      "pipeline": {
+        "title": "Sonia Ammar, Asha Banks, Shak Benjamin, Oliver Edis, Fernando Lindez and Loki Olin Cast in Prime Video’s ‘Rally’",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/prime-video-rally-casts-six-actors-julie-plec-tennis-1236779541/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "MGM+ revives Spartacus: House of Ashur for Season 2 after Starz cancellation",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/spartacus-house-of-ashur-season-2-mgm-revival-starz-1236977192"
+      ],
+      "pipeline": {
+        "title": "'Spartacus: House of Ashur' Revived for Season 2 at MGM+ After Starz\r\n Cancellation",
+        "url": "https://variety.com/2026/tv/news/spartacus-house-of-ashur-season-2-mgm-revival-starz-1236977192/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Apple TV renews Nocturne for Season 2",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/nocturne-renewed-season-2-apple-tv-1236977246"
+      ],
+      "pipeline": {
+        "title": "'Nocturne' Renewed for Season 2 at Apple TV",
+        "url": "https://variety.com/2026/tv/news/nocturne-renewed-season-2-apple-tv-1236977246/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Hulu renews Glen Powell's Chad Powers for third and final season",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/chad-powers-renewed-third-final-season-hulu-1236977566"
+      ],
+      "pipeline": {
+        "title": "‘Chad Powers’ Renewed for Third and Final Season by Hulu",
+        "url": "https://variety.com/2026/tv/news/chad-powers-renewed-third-final-season-hulu-1236977566/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "HBO orders Sunken Meadow pilot, Antonio Campos directing",
+      "discord_urls": [
+        "https://deadline.com/2026/12/hbo-sunken-meadow-mac-smullen-antonio-campos-luckychap-1237253369"
+      ],
+      "pipeline": {
+        "title": "HBO Orders ‘Sunken Meadow’ Pilot From Mac Smullen, LuckyChap And North Road TV Studios With Antonio Campos Directing and Producing",
+        "url": "https://deadline.com/2026/12/hbo-sunken-meadow-mac-smullen-antonio-campos-luckychap-1237253369/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [],
+  "false_negatives": [
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Ellen Pompeo joins Hulu's Lorena Bobbitt limited series",
+      "discord_urls": [
+        "https://deadline.com/2026/12/ellen-pompeo-cast-lorena-bobbitt-limited-series-hulu-1237252820"
+      ],
+      "pipeline_candidate": {
+        "title": "Ellen Pompeo Takes Onscreen Role in ‘Good American Family’ Lorena Bobbitt Series",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/good-american-family-ellen-pompeo-lorena-bobbitt-1236779341/",
+        "source": "The Hollywood Reporter",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": true,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "CASTING",
+      "discord_text": "Mary Steenburgen leads CBS comedy pilot Hilda! (In Lights)",
+      "discord_urls": [
+        "https://deadline.com/2026/12/mary-steenburgen-hilda-in-lights-cbs-comedy-pilot-1237253381"
+      ],
+      "pipeline_candidate": {
+        "title": "Mary Steenburgen to Lead ‘Hilda! (In Lights!)’ Comedy Pilot at CBS",
+        "url": "https://variety.com/2026/tv/news/mary-steenburgen-hilda-in-lights-comedy-pilot-cbs-1236978276/",
+        "source": "Variety",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Lou Diamond Phillips and John Ales join The Beast in Me Season 2",
+      "discord_urls": [
+        "https://deadline.com/2026/12/the-beast-in-me-john-ales-julia-chan-cast-season-2-1237252511"
+      ],
+      "pipeline_candidate": {
+        "title": "The Best Songs of 2026",
+        "url": "https://variety.com/lists/best-songs-of-2026/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "Peacock orders Eddie Murphy drama The Chairman, Guy Ritchie directing",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/eddie-murphy-the-chairman-peacock-guy-ritchie-butterworth-1236978377"
+      ],
+      "pipeline_candidate": {
+        "title": "Eddie Murphy Drama Series 'The Chairman' Ordered at Peacock; Guy\r\n Ritchie to Direct, John-Henry Butterworth & Georgia Lee Board as Showrunners",
+        "url": "https://variety.com/2026/tv/news/eddie-murphy-the-chairman-peacock-guy-ritchie-butterworth-1236978377/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "GREENLIT",
+      "discord_text": "J.A. Bayona directs live-action Attack on Titan for Warner Bros.",
+      "discord_urls": [
+        "https://deadline.com/2026/12/j-a-bayona-attack-on-titan-warner-bros-1237253450"
+      ],
+      "pipeline_candidate": {
+        "title": "J.A. Bayona To Direct & Produce Feature Take Of Manga Series ‘Attack On Titan’ For Warner Bros",
+        "url": "https://deadline.com/2026/12/j-a-bayona-attack-on-titan-warner-bros-1237253450/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "GREENLIT",
+      "discord_text": "Curry Barker remakes The Coffee Table for A24",
+      "discord_urls": [
+        "https://deadline.com/2026/12/curry-barker-the-coffee-table-english-remake-a24-caye-casas-1237253297"
+      ],
+      "pipeline_candidate": {
+        "title": "Curry Barker Teaming With Caye Casas On ‘The Coffee Table’ English-Language Remake For A24",
+        "url": "https://deadline.com/2026/12/curry-barker-the-coffee-table-english-remake-a24-caye-casas-1237253297/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "in_extended",
+      "discord_section": "GREENLIT",
+      "discord_text": "Robert Pattinson and Matt Reeves produce The Hidden remake at New Line",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610"
+      ],
+      "pipeline_candidate": {
+        "title": "Robert Pattinson and Matt Reeves to Produce Remake of ‘The Hidden’ at New Line",
+        "url": "https://variety.com/2026/film/news/robert-pattinson-matt-reeves-the-hidden-remake-new-line-1236978610/",
+        "source": "Variety",
+        "_score": 1.5,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "GREENLIT",
+      "discord_text": "Neon develops horror game adaptation Outlast",
+      "discord_urls": [
+        "https://deadline.com/2026/12/outlast-movie-neon-in-works-1237253215"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "RULES",
+      "discord_text": "Federal film tax credit stalls in Congress; backers now aim for 2027",
+      "discord_urls": [
+        "https://deadline.com/2026/12/film-incentive-congress-trump-1237252461"
+      ],
+      "pipeline_candidate": {
+        "title": "Federal Film Incentive Advocates Look To 2027 As Legislation Stalls In A Lame-Duck Congress",
+        "url": "https://deadline.com/2026/12/film-incentive-congress-trump-1237252461/",
+        "source": "Deadline",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": true,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}
