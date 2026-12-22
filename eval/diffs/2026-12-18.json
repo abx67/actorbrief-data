@@ -1,0 +1,390 @@
+{
+  "edition_date": "2026-12-18",
+  "computed_at": "2026-12-21T22:03:43.377508-08:00",
+  "counts": {
+    "pipeline_selected": 12,
+    "discord_published": 14,
+    "matched": 8,
+    "false_positives": 4,
+    "false_negatives": 6,
+    "fn_breakdown": {
+      "in_extended": 0,
+      "dropped_by_selector": 2,
+      "scraper_gap": 4
+    }
+  },
+  "metrics": {
+    "precision": 0.6667,
+    "recall": 0.5714,
+    "f1": 0.6154,
+    "jaccard": 0.4444
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Kate Hudson stars in Prime Video drama Calamities, produced by Glen Powell",
+      "discord_urls": [
+        "https://deadline.com/2026/12/kate-hudson-prime-video-drama-calamities-glen-powell-1237253857"
+      ],
+      "pipeline": {
+        "title": "Kate Hudson To Star In Prime Video Thriller Drama Series ‘Calamities’ From David Weil & Glen Powell",
+        "url": "https://deadline.com/2026/12/kate-hudson-prime-video-drama-calamities-glen-powell-1237253857/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Moisés Arias, Gil Bellows, Madeleine Arthur, Cassandra Naud join Mike Flanagan-produced horror Rot",
+      "discord_urls": [
+        "https://deadline.com/2026/12/mike-flanagan-horror-rot-adds-moises-arias-gil-bellows-1237254177"
+      ],
+      "pipeline": {
+        "title": "Moisés Arias, Gil Bellows, Madeleine Arthur & Cassandra Naud Join Mike Flanagan-Produced Horrror Pic ‘Rot’",
+        "url": "https://deadline.com/2026/12/mike-flanagan-horror-rot-adds-moises-arias-gil-bellows-1237254177/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Patti LuPone, Brad Garrett, Jo Koy join The Resurrection Club",
+      "discord_urls": [
+        "https://deadline.com/2026/12/patti-lupone-brad-garrett-jo-koy-the-resurrection-club-1237254583"
+      ],
+      "pipeline": {
+        "title": "Patti LuPone, Brad Garrett, Jo & Others Koy Join The Network’s ‘The Resurrection Club’",
+        "url": "https://deadline.com/2026/12/patti-lupone-brad-garrett-jo-koy-the-resurrection-club-1237254583/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Roadside Attractions buys Joan Collins and Isabella Rossellini thriller My Duchess",
+      "discord_urls": [
+        "https://deadline.com/2026/12/joan-collins-isabella-rossellini-my-duchess-1237254281"
+      ],
+      "pipeline": {
+        "title": "Joan Collins & Isabella Rossellini Thriller ‘My Duchess’ Acquired By Roadside Attractions",
+        "url": "https://deadline.com/2026/12/joan-collins-isabella-rossellini-my-duchess-1237254281/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Amazon MGM lands Misha Green's erotic thriller Paramour",
+      "discord_urls": [
+        "https://deadline.com/2026/12/amazon-mgm-studios-misha-green-paramour-1237254479"
+      ],
+      "pipeline": {
+        "title": "Amazon MGM Studios Picks Up Misha Green’s Erotic Thriller ‘Paramour’",
+        "url": "https://deadline.com/2026/12/amazon-mgm-studios-misha-green-paramour-1237254479/",
+        "source": "Deadline",
+        "_score": 1.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Michael Rosenbaum directs thriller Fletcher Lake",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/smallville-actor-michael-rosenbaum-1236779283"
+      ],
+      "pipeline": {
+        "title": "‘Smallville’ Actor Michael Rosenbaum to Direct ‘Fletcher Lake’ Thriller (Exclusive)",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/smallville-actor-michael-rosenbaum-1236779283/",
+        "source": "The Hollywood Reporter",
+        "_score": 1.5,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": true,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "fuzzy_title",
+      "match_score": 0.619,
+      "discord_section": "GREENLIT",
+      "discord_text": "Skydance sets a Halo movie and Warcraft series with Xbox",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/skydance-xbox-deal-halo-movie-david-ellison-1236979656"
+      ],
+      "pipeline": {
+        "title": "Skydance Sets ‘Halo’ Feature & ‘Warcraft’ Series In Deal With Xbox; Kilter Films To Produce TV Show",
+        "url": "https://deadline.com/2026/12/halo-feature-warcraft-series-skydance-xbox-kilter-films-1237254839/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "INDUSTRY",
+      "discord_text": "Gerardo Celasco and Natalia Castellanos launch a mentorship initiative for Latinos in entertainment",
+      "discord_urls": [
+        "https://deadline.com/2026/12/el-nido-mentorship-initiative-latinos-entertainment-1237254779"
+      ],
+      "pipeline": {
+        "title": "Gerardo Celasco & Natalia Castellanos Launch Mentorship Initiative Supporting Latinos In Entertainment",
+        "url": "https://deadline.com/2026/12/el-nido-mentorship-initiative-latinos-entertainment-1237254779/",
+        "source": "Deadline",
+        "_score": 1.0,
+        "_llm_score": 6,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "‘Buddy’ Gets Exclusive Shudder Release On New Year’s Day",
+      "url": "https://deadline.com/2026/12/buddy-exclusive-shudder-release-new-years-day-1237254723/",
+      "source": "Deadline",
+      "_score": 2.0,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Kendrick Lamar & Dave Free’s pgLang, Park County Part Ways On Matt Stone And Trey Parker Film As Project Continues To Move Forward At Paramount",
+      "url": "https://deadline.com/2026/12/pglang-park-county-untitled-matt-stone-and-trey-parker-film-1237254368/",
+      "source": "Deadline",
+      "_score": 1.0,
+      "_llm_score": 6,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": true,
+        "business": true,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Melissa McCarthy on Her Love of Working in TV and New Movie With “Fantastic Human” Connor Storrie",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/melissa-mccarthy-working-in-tv-connor-storrie-new-movie-1236780115/",
+      "source": "The Hollywood Reporter",
+      "_score": 1.0,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Netflix’s ‘Corrections’ Adaptation Adds Carrie Coon",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/carrie-coon-the-corrections-netflix-cast-1236779330/",
+      "source": "The Hollywood Reporter",
+      "_score": 2.0,
+      "_llm_score": 10,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": true,
+        "business": true,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Michael Stuhlbarg joins Paramount's Longlegs 2",
+      "discord_urls": [
+        "https://deadline.com/2026/12/longlegs-2-casts-michael-stuhlbarg-1237253952"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Simon Baker, Luke Hemsworth, Jarron Andy set for Warwick Thornton's First Warrior",
+      "discord_urls": [
+        "https://deadline.com/2026/12/warwick-thornton-simon-baker-luke-hemsworth-first-warrior-1237254202"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "GREENLIT",
+      "discord_text": "Amazon nears big deal for Jeremy Renner action film 12 Bullets",
+      "discord_urls": [
+        "https://deadline.com/2026/12/amazon-jeremy-renner-movie-12-bullets-big-deal-london-1237254190"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "GREENLIT",
+      "discord_text": "Mark Anthony Green directs climbing drama Saraghina for Orion",
+      "discord_urls": [
+        "https://deadline.com/2026/12/mark-anthony-green-directing-saraghina-orion-pictures-1237253388"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "Netflix cancels Leanne after 2 seasons; show eyes move to CBS",
+      "discord_urls": [
+        "https://deadline.com/2026/12/leanne-move-cbs-canceled-netflix-leanne-morgan-chuck-lorre-1237253665"
+      ],
+      "pipeline_candidate": {
+        "title": "‘Leanne’ Eyeing Move To CBS As Netflix Cancels Leanne Morgan Sitcom After 2 Seasons",
+        "url": "https://deadline.com/2026/12/leanne-move-cbs-canceled-netflix-leanne-morgan-chuck-lorre-1237253665/",
+        "source": "Deadline",
+        "_score": 1.0,
+        "_llm_score": 5,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "Costume Designers Guild nominations include The Odyssey, Michael, The Devil Wears Prada 2",
+      "discord_urls": [
+        "https://variety.com/2026/artisans/awards/costume-designers-guild-nominations-full-list-2027-1236978572"
+      ],
+      "pipeline_candidate": {
+        "title": "'The Odyssey,' ‘Michael’ and ‘The Devil Wears Prada 2’ Land Costume Designers Guild Nominations",
+        "url": "https://variety.com/2026/artisans/awards/costume-designers-guild-nominations-full-list-2027-1236978572/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}
