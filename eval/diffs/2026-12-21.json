@@ -1,0 +1,361 @@
+{
+  "edition_date": "2026-12-21",
+  "computed_at": "2026-12-22T22:04:00.898237-08:00",
+  "counts": {
+    "pipeline_selected": 10,
+    "discord_published": 11,
+    "matched": 6,
+    "false_positives": 4,
+    "false_negatives": 5,
+    "fn_breakdown": {
+      "in_extended": 1,
+      "dropped_by_selector": 3,
+      "scraper_gap": 1
+    }
+  },
+  "metrics": {
+    "precision": 0.6,
+    "recall": 0.5455,
+    "f1": 0.5715,
+    "jaccard": 0.4
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Betty Gilpin joins Meryl Streep in Netflix's The Corrections",
+      "discord_urls": [
+        "https://deadline.com/2026/12/betty-gilpin-meryl-streep-the-corrections-1237255746"
+      ],
+      "pipeline": {
+        "title": "Betty Gilpin Joins Meryl Streep In ‘The Corrections’ Series At Netflix",
+        "url": "https://deadline.com/2026/12/betty-gilpin-meryl-streep-the-corrections-1237255746/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Young Mazino and Christopher Eccleston lead sci-fi thriller Starfish",
+      "discord_urls": [
+        "https://deadline.com/2026/12/young-mazino-christopher-eccleston-sci-fi-movie-starfish-1237254282"
+      ],
+      "pipeline": {
+        "title": "Young Mazino & Christopher Eccleston Topline Sci-Fi Thriller ‘Starfish’",
+        "url": "https://deadline.com/2026/12/young-mazino-christopher-eccleston-sci-fi-movie-starfish-1237254282/",
+        "source": "Deadline",
+        "_score": 1.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Alan Tudyk and Sarah Desjardins wrap horror thriller Taste",
+      "discord_urls": [
+        "https://deadline.com/2026/12/alan-tudyk-sarah-desjardins-wrap-taste-horror-thriller-1237253474"
+      ],
+      "pipeline": {
+        "title": "Alan Tudyk, ‘Yellowjackets’ Star Sarah Desjardins Wrap On Horror Thriller ‘Taste’",
+        "url": "https://deadline.com/2026/12/alan-tudyk-sarah-desjardins-wrap-taste-horror-thriller-1237253474/",
+        "source": "Deadline",
+        "_score": 1.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Taika Waititi directs a Dungeon Crawler Carl movie alongside the Peacock series",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378"
+      ],
+      "pipeline": {
+        "title": "‘Dungeon Crawler Carl’ Movie in the Works From Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Netflix renews Jo Nesbø's Detective Hole for Season 2",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/jo-nesbo-detective-hole-season-2-netflix-1236981231"
+      ],
+      "pipeline": {
+        "title": "‘Jo Nesbø’s Detective Hole’ Renewed for Season 2 at Netflix (EXCLUSIVE)",
+        "url": "https://variety.com/2026/tv/news/jo-nesbo-detective-hole-season-2-netflix-1236981231/",
+        "source": "Variety",
+        "_score": 1.5,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Broadway's Titanique heads to movie theaters in 2027",
+      "discord_urls": [
+        "https://www.indiewire.com/news/business/titanique-broadway-coming-movie-theaters-1235238228"
+      ],
+      "pipeline": {
+        "title": "'Titanique' Live-Capture Coming to Movie Theaters in 2027 After Broadway Success",
+        "url": "https://www.indiewire.com/news/business/titanique-broadway-coming-movie-theaters-1235238228/",
+        "source": "Gmail (mail.indiewire.com)",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
+      "url": "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
+      "source": "Variety",
+      "_score": 1.0,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Scarlett Johansson Signed on for 'Batman 2' Because She'd 'Been Trying' to Work With Robert Pattinson 'For a Long Time' and Said: 'Maybe This Is Our…",
+      "url": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/",
+      "source": "Variety",
+      "_score": 1.0,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": true,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Hannah Stocking Stars in ‘Player’ Romantic-Revenge Microdrama, Premiering Exclusively on TikTok",
+      "url": "https://variety.com/2026/tv/news/hannah-stocking-player-microdrama-tiktok-trailer-1236978737/",
+      "source": "Variety",
+      "_score": 1.0,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Sophie Okonedo on Her Banner Year with ‘Mouse’ and ‘Clarissa,’ and Why She’s More Discerning Than Ever",
+      "url": "https://www.indiewire.com/awards/consider-this/sophie-okonedo-mouse-clarissa-interview-1235238377/",
+      "source": "IndieWire",
+      "_score": 1.0,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": true,
+        "business": false,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "in_extended",
+      "discord_section": "CASTING",
+      "discord_text": "Luke Kirby leads AMC-Netflix spy drama Bannerman",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/tv/tv-news/luke-kirby-bannerman-amc-netflix-1236781420"
+      ],
+      "pipeline_candidate": {
+        "title": "Luke Kirby to Lead AMC-Netflix Spy Drama ‘Bannerman’",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/luke-kirby-bannerman-amc-netflix-1236781420/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": 10,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": true,
+          "awards": true,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "CASTING",
+      "discord_text": "Peter Gallagher joins The Gilded Age Season 5",
+      "discord_urls": [
+        "https://deadline.com/2026/12/peter-gallagher-the-gilded-age-cast-season-5-interview-1237254730"
+      ],
+      "pipeline_candidate": {
+        "title": "'The Gilded Age' Bosses on Why Oscar and Enid Wouldn't Adopt Marian's Baby, Ada's Heartbreak and Switching Showrunners for Season 5: 'The Show Has…",
+        "url": "https://variety.com/2026/tv/news/the-gilded-age-season-4-finale-julian-fellowes-1236978163/",
+        "source": "Variety",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": true,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Kaia Gerber, Sunita Mani, Lukita Maxwell wrap time-loop film Catnap",
+      "discord_urls": [
+        "https://deadline.com/2026/12/kaia-gerber-sunita-mani-lukita-maxwell-cast-film-catnap-1237255560"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "GREENLIT",
+      "discord_text": "Family Guy, Bob's Burgers, American Dad set 2027 return dates on Fox",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/family-guy-bobs-burgers-american-dad-2027-release-dates-1236981624"
+      ],
+      "pipeline_candidate": {
+        "title": "‘Family Guy,’ ‘Bob’s Burgers’ and ‘American Dad’ Set 2027 Release Dates on Fox After Skipping Fall",
+        "url": "https://variety.com/2026/tv/news/family-guy-bobs-burgers-american-dad-2027-release-dates-1236981624/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 2,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "AWARDS",
+      "discord_text": "Make-Up Artists and Hair Stylists Guild nominations led by Obsession, Digger, Michael",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/makeup-hairstylist-guild-nominations-2027-1236979104"
+      ],
+      "pipeline_candidate": {
+        "title": "‘Obsession,’ ‘Digger’ and ‘Michael’ Lead Make-Up Artists and Hair Stylists Guild Nominations",
+        "url": "https://variety.com/2026/film/news/makeup-hairstylist-guild-nominations-2027-1236979104/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}
