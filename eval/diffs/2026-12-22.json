@@ -1,0 +1,336 @@
+{
+  "edition_date": "2026-12-22",
+  "computed_at": "2026-12-23T22:04:10.516877-08:00",
+  "counts": {
+    "pipeline_selected": 12,
+    "discord_published": 8,
+    "matched": 6,
+    "false_positives": 6,
+    "false_negatives": 2,
+    "fn_breakdown": {
+      "in_extended": 0,
+      "dropped_by_selector": 2,
+      "scraper_gap": 0
+    }
+  },
+  "metrics": {
+    "precision": 0.5,
+    "recall": 0.75,
+    "f1": 0.6,
+    "jaccard": 0.4286
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Max Burkholder leads dramedy pilot Before the Drugs Kick In",
+      "discord_urls": [
+        "https://deadline.com/2026/12/ted-parenthood-max-burkholder-pilot-before-drugs-kick-in-1237256071"
+      ],
+      "pipeline": {
+        "title": "‘Ted’ & ‘Parenthood’ Star Max Burkholder Leads Pilot Dramedy ‘Before The Drugs Kick In’",
+        "url": "https://deadline.com/2026/12/ted-parenthood-max-burkholder-pilot-before-drugs-kick-in-1237256071/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "AMC's Leawood and Lionsgate buy Gerard Butler action film Empire City",
+      "discord_urls": [
+        "https://deadline.com/2026/12/gerard-butler-movie-empire-city-sells-amc-leawood-lionsgate-1237256472"
+      ],
+      "pipeline": {
+        "title": "AMC’s Leawood & Lionsgate Win Rights To Gerard Butler Action Pic ‘Empire City’ Marking Leawood’s First Acquisition & An Intriguing Model",
+        "url": "https://deadline.com/2026/12/gerard-butler-movie-empire-city-sells-amc-leawood-lionsgate-1237256472/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Seth Green and Ashley Greene rom-com Grace Period lands a release",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/grace-period-seth-green-ashley-greene-facinelli-release-1236782012"
+      ],
+      "pipeline": {
+        "title": "Seth Green, Ashley Greene Rom-Com ‘Grace Period’ From Director Peter Facinelli Lands Release (Exclusive)",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/grace-period-seth-green-ashley-greene-facinelli-release-1236782012/",
+        "source": "The Hollywood Reporter",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": true,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Films Boutique picks up Sundance-bound Memorial, starring Sergi López",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/sergi-perez-memorial-sergi-lopez-films-boutique-sundance-1236982914"
+      ],
+      "pipeline": {
+        "title": "Sundance-Bound ‘Memorial,’ Starring ‘Sirat’s’ Sergi López, Picked Up by Films Boutique (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/sergi-perez-memorial-sergi-lopez-films-boutique-sundance-1236982914/",
+        "source": "Variety",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": true,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "AWARDS",
+      "discord_text": "Black Film Critics Circle names The Odyssey best film of 2026",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/2026-black-film-critics-circle-awards-winners-1236781766"
+      ],
+      "pipeline": {
+        "title": "The Black Film Critics Circle Names ‘The Odyssey’ Best Film of 2026",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/2026-black-film-critics-circle-awards-winners-1236781766/",
+        "source": "The Hollywood Reporter",
+        "_score": 1.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": true,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "RULES",
+      "discord_text": "Georgia weighs whether its film tax credits can protect workers from AI",
+      "discord_urls": [
+        "https://www.indiewire.com/features/interviews/georgia-film-tax-credit-protect-workers-from-ai-1235238526"
+      ],
+      "pipeline": {
+        "title": "Georgia Built Its Film Industry on Tax Credits. Can Those Same\r\n Incentives Keep AI From Taking It Apart?",
+        "url": "https://www.indiewire.com/features/interviews/georgia-film-tax-credit-protect-workers-from-ai-1235238526/",
+        "source": "Gmail (mail.indiewire.com)",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "'The Other Bennet Sister' Stars Ella Bruccoleri and Dónal Finn Tease a Christmas Special Designed to Delight",
+      "url": "https://www.indiewire.com/features/interviews/the-other-bennet-sister-ella-bruccoleri-donal-finn-special-1235236541/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": 6,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "renewed the drama series for a third season",
+      "url": "https://deadline.com/2026/01/the-pitt-renewed-season-3-hbo-max-1236675873/",
+      "source": "Deadline",
+      "_score": 1.5,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "CNN Renews ‘Have I Got News For You’ For Sixth Season",
+      "url": "https://deadline.com/2026/12/cnn-renews-have-i-got-news-for-you-1237256776/",
+      "source": "Deadline",
+      "_score": 1.0,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "'Dungeon Crawler Carl' Movie in the Works With Director Taika Waititi, Joining Peacock's TV Series as Franchise Expands (EXCLUSIVE)",
+      "url": "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/",
+      "source": "Variety",
+      "_score": 1.5,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": true,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Indie Producers In Canada Find YouTube a Better Bet Than Hoping to Sell to TV Networks",
+      "url": "https://www.hollywoodreporter.com/business/business-news/youtube-canadian-content-makers-1236782222/",
+      "source": "The Hollywood Reporter",
+      "_score": 1.0,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Kevin Feige Promises MCU Will ‘Simplify Down to a Singular Universe’ Following Release of ‘Avengers: Secret Wars’",
+      "url": "https://www.thewrap.com/creative-content/movies/kevin-feige-says-mcu-simplify-down-avengers-secret-wars/",
+      "source": "The Wrap",
+      "_score": 1.0,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "IN MEMORIAM",
+      "discord_text": "Clint Eastwood, Oscar-winning actor and director, dies at 96",
+      "discord_urls": [
+        "https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065"
+      ],
+      "pipeline_candidate": {
+        "title": "died on December 22 at age 96",
+        "url": "https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/",
+        "source": "Deadline",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "RULES",
+      "discord_text": "Lionsgate used AI dubbing on Michael after its third act was scrapped",
+      "discord_urls": [
+        "https://deadline.com/2026/12/lionsgate-ai-dubbing-michael-third-act-junked-1237255585"
+      ],
+      "pipeline_candidate": {
+        "title": "Lionsgate Used AI to Redub ‘Michael’ After Third Act Was Retooled to Remove Abuse Allegations",
+        "url": "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
+        "source": "Variety",
+        "_score": 1.0,
+        "_llm_score": 2,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}
