@@ -1,0 +1,207 @@
+{
+  "edition_date": "2026-12-23",
+  "computed_at": "2026-12-24T22:03:45.889246-08:00",
+  "counts": {
+    "pipeline_selected": 9,
+    "discord_published": 3,
+    "matched": 3,
+    "false_positives": 6,
+    "false_negatives": 0,
+    "fn_breakdown": {
+      "in_extended": 0,
+      "dropped_by_selector": 0,
+      "scraper_gap": 0
+    }
+  },
+  "metrics": {
+    "precision": 0.3333,
+    "recall": 1.0,
+    "f1": 0.5,
+    "jaccard": 0.3333
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Gabrielle Dennis, Domenick Lombardozzi, Ariana Guerra, Cedric Joe exit Netflix's Nemesis ahead of Season 2 amid budget cuts",
+      "discord_urls": [
+        "https://deadline.com/2026/12/nemesis-cast-leaving-season-2-budget-cuts-gabrielle-dennis-1237256774"
+      ],
+      "pipeline": {
+        "title": "Netflix’s ‘Nemesis’ Losing Four Cast Members Ahead Of Season 2 Amid Budget Cuts",
+        "url": "https://deadline.com/2026/12/nemesis-cast-leaving-season-2-budget-cuts-gabrielle-dennis-1237256774/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 6,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Warner Bros. dates M. Night Shyamalan's next film for 2028; Ryan Reynolds' Animal Friends comes off the calendar",
+      "discord_urls": [
+        "https://www.hollywoodreporter.com/movies/movie-news/m-night-shyamalan-release-warner-bros-animal-friends-nasty-1236783254"
+      ],
+      "pipeline": {
+        "title": "M. Night Shyamalan’s Next Movie Sets 2028 Release From Warner Bros. as Ryan Reynolds’ ‘Animal Friends’ Removed From Calendar",
+        "url": "https://www.hollywoodreporter.com/movies/movie-news/m-night-shyamalan-release-warner-bros-animal-friends-nasty-1236783254/",
+        "source": "The Hollywood Reporter",
+        "_score": 1.5,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Heated Rivalry wraps Christmas special starring François Arnaud and Robbie G.K.",
+      "discord_urls": [
+        "https://deadline.com/2026/12/heated-rivalry-wraps-a-kingfisher-christmas-special-1237257716"
+      ],
+      "pipeline": {
+        "title": "‘Heated Rivalry’ Wraps ‘A Kingfisher Christmas’ Special Starring François Arnaud & Robbie G.K.",
+        "url": "https://deadline.com/2026/12/heated-rivalry-wraps-a-kingfisher-christmas-special-1237257716/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "Matthew Mercer on 'Critical Role' Live-Action Movie Script, Unique\r\n 'Warframe' Role and What Disney IP He Wants in 'Kingdom Hearts 4'",
+      "url": "https://variety.com/2026/gaming/news/matthew-mercer-critical-role-movie-kingdom-hearts-4-warframe-1236983721/",
+      "source": "Gmail (mail.variety.com)",
+      "_score": 2.0,
+      "_llm_score": 8,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": true,
+        "business": true,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "With ‘Avengers: Doomsday’ and ‘Secret Wars,’ Marvel Studios Is Testing the Limits of Adapting Comic Books into Live-Action Cinema",
+      "url": "https://www.indiewire.com/news/analysis/avengers-doomsday-secret-wars-marvel-comic-book-problem-mcu-1235238837/",
+      "source": "Gmail (mail.indiewire.com)",
+      "_score": 2.0,
+      "_llm_score": 8,
+      "_breadth": 2,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "went into production",
+      "url": "https://deadline.com/2026/12/heated-rivalry-christmas-movie-robbie-gk-francois-arnaud-1237246570/",
+      "source": "Deadline",
+      "_score": 1.5,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "‘Heated Rivalry’ Season 2 Will Be the ‘Same Smutty Show’ With ‘A Lot of Sex,’ Promises Creator",
+      "url": "https://variety.com/2026/tv/news/heated-rivalry-season-2-smutty-sex-1236983842/",
+      "source": "Variety",
+      "_score": 1.0,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Lionsgate, Studio With “For Sale” Sign Attached, Is On a Winning Streak",
+      "url": "https://www.hollywoodreporter.com/business/business-news/lionsgate-screen-adaptations-1236783184/",
+      "source": "The Hollywood Reporter",
+      "_score": 2.0,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": true,
+        "awards": true,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "‘Bouffons,’ Short Film From Shy Ranje and Arun Jaxon George, Begins Production",
+      "url": "https://www.indiewire.com/news/general-news/bouffons-short-film-shy-ranje-arun-jaxon-george-1235239088/",
+      "source": "IndieWire",
+      "_score": 1.5,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": []
+}
