@@ -1,0 +1,191 @@
+{
+  "edition_date": "2026-12-28",
+  "computed_at": "2026-12-29T22:03:20.026280-08:00",
+  "counts": {
+    "pipeline_selected": 6,
+    "discord_published": 5,
+    "matched": 3,
+    "false_positives": 3,
+    "false_negatives": 2,
+    "fn_breakdown": {
+      "in_extended": 0,
+      "dropped_by_selector": 1,
+      "scraper_gap": 1
+    }
+  },
+  "metrics": {
+    "precision": 0.5,
+    "recall": 0.6,
+    "f1": 0.5455,
+    "jaccard": 0.375
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Emily Deschanel and James Roday Rodriguez star in Sarah Smick's Thoughts and Prayers",
+      "discord_urls": [
+        "https://deadline.com/2026/12/emily-deschanel-james-roday-rodriguez-thoughts-and-prayers-1237259268"
+      ],
+      "pipeline": {
+        "title": "Emily Deschanel & James Roday Rodriguez Star In  Sarah Smick’s ‘Thoughts And Prayers’ Inspired By Director’s Palisades Fire Experience",
+        "url": "https://deadline.com/2026/12/emily-deschanel-james-roday-rodriguez-thoughts-and-prayers-1237259268/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": true,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Lee Sinje and Caitlin Fang reunite for body horror The Daughter, now shooting",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/the-eye-lee-sinje-caitlin-fang-body-horror-the-daughter-1236984954"
+      ],
+      "pipeline": {
+        "title": "‘The Eye’ Star Lee Sinje, ‘American Girl’ Actor Caitlin Fang Reunite for Body Horror Film ‘The Daughter,’ Now Shooting in Malaysia (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/the-eye-lee-sinje-caitlin-fang-body-horror-the-daughter-1236984954/",
+        "source": "Variety",
+        "_score": 2.0,
+        "_llm_score": 6,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": true,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Peacock renews Amy Poehler's comedy Dig for Season 2",
+      "discord_urls": [
+        "https://variety.com/2026/tv/news/amy-poehler-dig-renewed-season-2-peacock-comedy-1236984914"
+      ],
+      "pipeline": {
+        "title": "Amy Poehler’s Peacock Comedy 'Dig' Renewed for Season 2",
+        "url": "https://variety.com/2026/tv/news/amy-poehler-dig-renewed-season-2-peacock-comedy-1236984914/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 2,
+        "_signals": {
+          "casting": true,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "received its official title",
+      "url": "https://deadline.com/2026/04/one-piece-season-3-title-release-window-details-lego-special-1236783252/",
+      "source": "Deadline",
+      "_score": 1.0,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "third season renewal",
+      "url": "https://deadline.com/2025/08/one-piece-renewed-for-third-season-netflix-1236482980/",
+      "source": "Deadline",
+      "_score": 1.5,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": true,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Where to Watch the 2026 Kennedy Center Honors Ceremony Streaming Online for Free",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-kennedy-center-honors-2026-ceremony-stream-online-free-1236781575/",
+      "source": "The Hollywood Reporter",
+      "_score": 1.0,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Michael Sirow and Tennyson Crowe join Russell Crowe in sci-fi thriller Bluefly",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/michael-sirow-tennyson-crowe-join-russell-crowe-bluefly-1236985463"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "INDUSTRY",
+      "discord_text": "Sony takes down an AI-generated Demon Slayer fan movie over copyright",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/sony-pictures-takes-down-demon-slayer-ai-fan-movie-1236985222"
+      ],
+      "pipeline_candidate": {
+        "title": "Sony Pictures Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement",
+        "url": "https://variety.com/2026/film/news/sony-pictures-takes-down-demon-slayer-ai-fan-movie-1236985222/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": 2.0,
+        "_llm_score": 2,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": true,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}
