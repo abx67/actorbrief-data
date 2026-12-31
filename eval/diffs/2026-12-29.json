@@ -1,0 +1,166 @@
+{
+  "edition_date": "2026-12-29",
+  "computed_at": "2026-12-30T22:03:22.716204-08:00",
+  "counts": {
+    "pipeline_selected": 6,
+    "discord_published": 4,
+    "matched": 3,
+    "false_positives": 3,
+    "false_negatives": 1,
+    "fn_breakdown": {
+      "in_extended": 0,
+      "dropped_by_selector": 0,
+      "scraper_gap": 1
+    }
+  },
+  "metrics": {
+    "precision": 0.5,
+    "recall": 0.75,
+    "f1": 0.6,
+    "jaccard": 0.4286
+  },
+  "matched": [
+    {
+      "match_type": "fuzzy_title",
+      "match_score": 0.896,
+      "discord_section": "CASTING",
+      "discord_text": "Hiam Abbass and Sofia Asir reunite for Gaza-set sci-fi short Song of the Birds",
+      "discord_urls": [
+        "https://variety.com/2026/film/global/hiam-abbass-sofia-asir-gaza-sci-fi-song-of-the-birds-1236985458"
+      ],
+      "pipeline": {
+        "title": "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi ‘Song of the Birds’ (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/hiam-abbass-sofia-asir-gaza-sci-fi-song-of-the-birds-1236985458/",
+        "source": "Variety",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Still uncast for 2027: big TV roles in Star Trek, Warcraft, Clueless and Glee",
+      "discord_urls": [
+        "https://deadline.com/2026/12/tv-casting-2027-star-trek-warcraft-glee-clueless-1237256420"
+      ],
+      "pipeline": {
+        "title": "TV Casting Conundrums: From ‘Star Trek’ To ‘Warcraft’, ‘Clueless’ To ‘Glee’, The Biggest Roles To Be Filled In 2027",
+        "url": "https://deadline.com/2026/12/tv-casting-2027-star-trek-warcraft-glee-clueless-1237256420/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "RULES",
+      "discord_text": "Sen. Adam Schiff says the federal film and TV tax credit push resumes in 2027 after stalling in Congress",
+      "discord_urls": [
+        "https://deadline.com/2026/12/federal-film-incentive-adam-schiff-2027-princess-bride-1237259534"
+      ],
+      "pipeline": {
+        "title": "Adam Schiff Resurrects ‘The Princess Bride’ Quote To Prove Dedication For Passing Federal Film Incentive",
+        "url": "https://deadline.com/2026/12/federal-film-incentive-adam-schiff-2027-princess-bride-1237259534/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": true,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "The Next Level: Video Game Adaptations Heading To Film & TV In 2027 And Beyond",
+      "url": "https://deadline.com/2026/12/video-game-movies-tv-shows-2027-beyond-1237253275/",
+      "source": "Deadline",
+      "_score": 2.0,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "Michael Sirow and Tennyson Crowe Join Russell Crowe and Priyanka Chopra Jonas in Sci-Fi Action Thriller ‘Bluefly’ (EXCLUSIVE)",
+      "url": "https://variety.com/2026/film/news/michael-sirow-tennyson-crowe-join-russell-crowe-bluefly-1236985463/",
+      "source": "Variety",
+      "_score": 2.0,
+      "_llm_score": 10,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "‘Dig’ Unearths Second Season Renewal at Peacock",
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/dig-renewed-season-2-peacock-1236786368/",
+      "source": "The Hollywood Reporter",
+      "_score": 1.5,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": true,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Sarah Chalfie and Donald Corren star in the world premiere play How to Conquer America in Denver",
+      "discord_urls": [
+        "https://playbill.com/article/see-whos-starring-in-world-premiere-of-david-myers-how-to-conquer-america-a-mostly-true-history-of-yogurt"
+      ],
+      "pipeline_candidate": null
+    }
+  ]
+}
