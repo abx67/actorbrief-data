@@ -1,0 +1,208 @@
+{
+  "edition_date": "2026-12-30",
+  "computed_at": "2026-12-31T22:02:47.880537-08:00",
+  "counts": {
+    "pipeline_selected": 7,
+    "discord_published": 5,
+    "matched": 3,
+    "false_positives": 4,
+    "false_negatives": 2,
+    "fn_breakdown": {
+      "in_extended": 0,
+      "dropped_by_selector": 1,
+      "scraper_gap": 1
+    }
+  },
+  "metrics": {
+    "precision": 0.4286,
+    "recall": 0.6,
+    "f1": 0.5,
+    "jaccard": 0.3333
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Jean Elie and CJ Obilom lead vertical mockumentary series Living Practical",
+      "discord_urls": [
+        "https://deadline.com/2026/12/jean-elie-living-practical-mockumentary-1237260103"
+      ],
+      "pipeline": {
+        "title": "‘Insecure’ Alum Jean Elie Sets Vertical Mockumentary Series ‘Living Practical’",
+        "url": "https://deadline.com/2026/12/jean-elie-living-practical-mockumentary-1237260103/",
+        "source": "Deadline",
+        "_score": 2.0,
+        "_llm_score": 9,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "CASTING",
+      "discord_text": "Still uncast for 2027: big movie roles, from Bond girls to X-Men's Gambit",
+      "discord_urls": [
+        "https://deadline.com/2026/12/movie-roles-casting-2027-bond-girls-gambit-1237256402"
+      ],
+      "pipeline": {
+        "title": "Casting Conundrums For 2027, From Bond Girls To X-Men, ‘Daddy Issues’ To ‘Call Of Duty’",
+        "url": "https://deadline.com/2026/12/movie-roles-casting-2027-bond-girls-gambit-1237256402/",
+        "source": "Deadline",
+        "_score": 1.0,
+        "_llm_score": 8,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    },
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Magnolia sets concert film Patti Smith: Year of Horses for Feb. 12",
+      "discord_urls": [
+        "https://www.indiewire.com/news/breaking-news/patti-smith-year-of-horses-doc-sells-to-magnolia-1235239981"
+      ],
+      "pipeline": {
+        "title": "Magnolia Acquires 'Patti Smith: Year of Horses,' Plans February\r\n Theatrical Release",
+        "url": "https://www.indiewire.com/news/breaking-news/patti-smith-year-of-horses-doc-sells-to-magnolia-1235239981/",
+        "source": "Gmail (mail.indiewire.com)",
+        "_score": 2.0,
+        "_llm_score": 8,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "10 International TV Reboots & Remakes To Look Out For In 2027",
+      "url": "https://deadline.com/2026/12/international-tv-reboots-remakes-2027-1237255716/",
+      "source": "Deadline",
+      "_score": 1.0,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "All Creatures Great and Small",
+      "url": "https://deadline.com/2025/08/all-creatures-great-and-small-new-castmembers-sixth-season-1236494183/",
+      "source": "Deadline",
+      "_score": 2.0,
+      "_llm_score": 9,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "‘Wallace & Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List",
+      "url": "https://variety.com/2026/film/news/nick-park-knighted-in-uk-new-year-honors-list-1236986581/",
+      "source": "Variety",
+      "_score": 1.0,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    },
+    {
+      "title": "7 New Shows Coming to Apple TV in 2027",
+      "url": "https://www.thewrap.com/creative-content/what-to-watch/new-2027-apple-tv-shows/",
+      "source": "The Wrap",
+      "_score": 1.0,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": true,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "scraper_gap",
+      "discord_section": "CASTING",
+      "discord_text": "Nick Adams and Alan Mingo, Jr. join readings of new play Bring Bring, directed by Telly Leung",
+      "discord_urls": [
+        "https://playbill.com/article/telly-leung-will-direct-nick-adams-more-in-bring-bring-readings"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "RULES",
+      "discord_text": "Judge dismisses Q'orianka Kilcher's federal suit claiming Avatar used her likeness; her lawyer plans to continue in state court",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/james-cameron-beats-lawsuit-avatar-likeness-neytiri-1236986527"
+      ],
+      "pipeline_candidate": {
+        "title": "James Cameron Beats Lawsuit Claiming ‘Avatar’ Ripped Off Actor’s Likeness to Create Neytiri",
+        "url": "https://variety.com/2026/film/news/james-cameron-beats-lawsuit-avatar-likeness-neytiri-1236986527/",
+        "source": "Gmail (mail.variety.com)",
+        "_score": -100.0,
+        "_llm_score": -1,
+        "_breadth": 2,
+        "_signals": {
+          "casting": false,
+          "career": true,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": true,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}
