@@ -1,0 +1,132 @@
+{
+  "edition_date": "2026-12-31",
+  "computed_at": "2027-01-01T22:03:19.583507-08:00",
+  "counts": {
+    "pipeline_selected": 2,
+    "discord_published": 6,
+    "matched": 1,
+    "false_positives": 1,
+    "false_negatives": 5,
+    "fn_breakdown": {
+      "in_extended": 0,
+      "dropped_by_selector": 1,
+      "scraper_gap": 4
+    }
+  },
+  "metrics": {
+    "precision": 0.5,
+    "recall": 0.1667,
+    "f1": 0.25,
+    "jaccard": 0.1429
+  },
+  "matched": [
+    {
+      "match_type": "url",
+      "match_score": 1.0,
+      "discord_section": "GREENLIT",
+      "discord_text": "Subhrajit Mitra's two-part biopic Yugavatar Sri Ramakrishna films in March; casting is underway",
+      "discord_urls": [
+        "https://variety.com/2026/film/news/sri-ramakrishna-biopic-subhrajit-mitra-1236985996"
+      ],
+      "pipeline": {
+        "title": "Sri Ramakrishna Two-Part Biopic in the Works From ‘Avijatrik’ Director Subhrajit Mitra (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/news/sri-ramakrishna-biopic-subhrajit-mitra-1236985996/",
+        "source": "Variety",
+        "_score": 1.5,
+        "_llm_score": 6,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": true,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ],
+  "false_positives": [
+    {
+      "title": "Magnolia Pictures Acquires U.S. Rights to ‘Patti Smith: Year Of Horses’ Concert Documentary — Film News in Brief",
+      "url": "https://variety.com/2026/music/news/film-news-in-brief-dec-31-2026-1236986329/",
+      "source": "Variety",
+      "_score": 1.5,
+      "_llm_score": 8,
+      "_breadth": 1,
+      "_signals": {
+        "casting": false,
+        "career": false,
+        "business": false,
+        "awards": false,
+        "policy": false,
+        "hard_reject": false,
+        "soft_reject": false
+      }
+    }
+  ],
+  "false_negatives": [
+    {
+      "reason": "scraper_gap",
+      "discord_section": "RULES",
+      "discord_text": "From Jan. 1, California ads must disclose AI-generated performers (SB 1050)",
+      "discord_urls": [
+        "https://www.sagaftra.org/california-law-now-requires-disclosure-ai-generated-performances-advertising"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "RULES",
+      "discord_text": "From Jan. 1, California's likeness law covers AI digital replicas of your voice or image (SB 1111)",
+      "discord_urls": [
+        "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "RULES",
+      "discord_text": "SAG-AFTRA Health Plan's 2027 minimum earnings rise to $28,933, and premiums go up",
+      "discord_urls": [
+        "https://www.sagaftraplans.org/health/news-resources/news/655-changes-minimum-earnings-requirements-and-premiums"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "scraper_gap",
+      "discord_section": "RULES",
+      "discord_text": "New SAG-AFTRA TV rule: on seasons filming from Jan. 1, weekly players in 60%+ of episodes get at least 120% of scale past that mark",
+      "discord_urls": [
+        "https://www.sagaftra.org/sites/default/files/2026-05/2026%20TV-Theatrical%20Contracts%20Summary%20of%20Tentative%20Agreement.pdf"
+      ],
+      "pipeline_candidate": null
+    },
+    {
+      "reason": "dropped_by_selector",
+      "discord_section": "INDUSTRY",
+      "discord_text": "A24 buys L.A.'s Los Feliz 3 Theatre; it will also host live shows after renovations",
+      "discord_urls": [
+        "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786"
+      ],
+      "pipeline_candidate": {
+        "title": "A24 Acquires L.A.’s Los Feliz Theatre; Will Close & Reopen In 2027 Following Renovations",
+        "url": "https://deadline.com/2026/12/a24-los-feliz-theatre-1237260786/",
+        "source": "Deadline",
+        "_score": 1.5,
+        "_llm_score": 1,
+        "_breadth": 1,
+        "_signals": {
+          "casting": false,
+          "career": false,
+          "business": false,
+          "awards": false,
+          "policy": false,
+          "hard_reject": false,
+          "soft_reject": false
+        }
+      }
+    }
+  ]
+}
